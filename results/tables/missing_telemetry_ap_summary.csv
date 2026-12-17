@@ -1,0 +1,7 @@
+# Summary transcribed from the recorded MIRAGE run notes; not the per-run prediction files.
+missing_event_rate,aggregate_rf_ap,graph_context_rf_ap,aggregate_rf_repetitions,graph_context_rf_repetitions
+0,0.504745,0.382078,1,1
+0.15,0.323408,0.225913,3,3
+0.30,0.180539,0.109645,3,3
+0.50,0.089670,0.065599,3,3
+0.70,0.040161,0.036352,3,3
