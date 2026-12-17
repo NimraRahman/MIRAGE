@@ -12,7 +12,7 @@ I used two separate tracks because they use different data and evaluate differen
 
 MIRAGE is a research prototype, not a deployed Linux defence system.
 
-## Where to start
+## Starting Point
 
 For the main provenance experiments, open **[MIRAGE final code notebook](notebooks/MIRAGE_final_code_.ipynb)**. Its saved outputs include the P1, missing-telemetry, P2, P3 and V4 completion messages.
 
@@ -20,7 +20,7 @@ For my separate synthetic reinforcement-learning experiment, open **[MIRAGE Acti
 
 I have kept two earlier reference notebooks in [notebooks/archive/](notebooks/archive/). Their companion Python exports are in [scripts/](scripts/). The earlier PPO reference script is not the source that generated my later PPO v2 results.
 
-## What I set out to investigate
+## Research Questions Investigation
 
 | Component | Question I investigated |
 |---|---|
@@ -48,7 +48,7 @@ I developed MIRAGE as a multi-track research prototype to examine several stages
 
 Taken together, these experiments provide a broad empirical investigation of provenance attribution, incomplete telemetry, graph-based investigation and defensive decision-making. They also identify current limitations in attribution precision, telemetry resilience, path-level validation and benign-system safety.
 
-## Main recorded results
+## Results
 
 I transcribed the figures below from the saved project result files and notebook outputs. I have not performed a new end-to-end rerun as part of preparing this repository.
 
@@ -110,7 +110,7 @@ For the real-data track, I used the preprocessed **PIDSMaker THEIA_E3** dataset.
 
 I have not committed raw THEIA_E3 data to this repository. The notebook retrieves the dataset from [Hugging Face](https://huggingface.co/datasets/pidsmaker/datasets). Follow the dataset and third-party licence/terms.
 
-## How I compare the work with published research
+## Comparison with Related Research
 
 I represent MIRAGE as **one row** in the comparison, with P1, missing telemetry, P2, V4, P3 and PPO grouped together. Published systems appear on separate rows.
 
