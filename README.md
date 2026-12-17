@@ -60,7 +60,7 @@ Two attack campaigns were evaluated:
 - **Browser Extension** — the attack campaign associated with the THEIA E3 browser-extension scenario.
 - **Firefox Backdoor** — the Firefox backdoor campaign.
 
-The experiment used the ORTHRUS ground-truth mapping available in the pipeline. The mapped campaign labels included 61 Browser Extension and 58 Firefox Backdoor labelled index IDs; the process-level positive counts in the evaluated graph were 61 and 49? **See the experiment metadata before interpreting these as process-level counts.** The exact mapping and entity granularity must be preserved when the original run manifests are uploaded.
+The experiment used the ORTHRUS ground-truth mapping available in the pipeline. The run record states that 61 Browser Extension and 58 Firefox Backdoor UUIDs were mapped to index IDs, with no unmapped IDs. UUID/index-ID counts and process-level counts are different units and should not be conflated.
 
 ### Sampling used in the current run
 
