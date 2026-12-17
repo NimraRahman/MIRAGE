@@ -1,4 +1,4 @@
-# How I compare MIRAGE with recent provenance research
+# Comparing MIRAGE with recent provenance research
 
 I present MIRAGE as **one complete research prototype row**. I group my P1, missing-telemetry, P2, V4, P3 and PPO results in that one row. I list published papers and benchmark systems separately.
 
