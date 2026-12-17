@@ -1,0 +1,3 @@
+fold,training_campaign,testing_campaign,labelled_source_precision_k10,labelled_source_precision_k25,labelled_source_precision_k50,deduplicated_path_records,interpretation
+1,Browser Extension,Firefox Backdoor,1.00,0.76,0.48,716,"Source-node ground-truth overlap only; not path-level precision."
+2,Firefox Backdoor,Browser Extension,0.00,0.32,0.64,25329,"Source-node ground-truth overlap only; not path-level precision."
