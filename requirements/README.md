@@ -1,10 +1,10 @@
 # Python dependencies
 
-Exact dependency files will be added after recovering the original Colab runtime versions.
+Two unpinned dependency lists are provided:
 
-Separate dependency files will be maintained for:
+- [`theia_requirements.txt`](theia_requirements.txt) — dependencies imported/installed by the THEIA_E3 pipeline.
+- [`ppo_requirements.txt`](ppo_requirements.txt) — dependencies for the earlier Gymnasium/Stable-Baselines3 PPO reference.
 
-- the THEIA_E3 empirical pipeline;
-- the synthetic Gymnasium / Stable-Baselines3 PPO simulator.
+These are package-name lists, not a captured historical lockfile. The notebooks/scripts install some dependencies directly, and no claim is made that current package releases reproduce the historical environment exactly.
 
-Do not install arbitrary latest package versions and assume they reproduce historical outputs. Exact versions, Python version, hardware/runtime, and relevant optional packages should be recorded from the original experiment environment.
+For reproducible publication, record the Python version, package versions, Colab runtime, CUDA/GPU details if relevant, dataset revision, random seeds, configuration, and all sampling/threshold parameters.
