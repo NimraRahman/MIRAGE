@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use MIRAGE in research, please cite this repository and the relevant underlying dataset and research papers."
+title: "MIRAGE: Provenance-Guided Threat Attribution and Experimental Cyber Defence"
+type: software
+authors:
+  - family-names: Rahman
+    given-names: Nimra
+version: 0.1.0
+date-released: 2026-12-17
+repository-code: "https://github.com/NimraRahman/MIRAGE"
