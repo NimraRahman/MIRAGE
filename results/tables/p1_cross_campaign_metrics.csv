@@ -1,0 +1,6 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: p1_cross_campaign_metrics.csv>index,fold,model,average_precision,roc_auc,f1,balanced_accuracy,precision_at_1pct,recall_at_1pct,precision_at_5pct,recall_at_5pct,benign_process_fpr,test_nodes,known_positive_nodes
+0,Browser Extension -> Firefox Backdoor,Aggregate baseline,0.559902,0.94074,0.061758,0.79082,0.253846,0.568966,0.052632,0.586207,0.0,12903,58
+1,Browser Extension -> Firefox Backdoor,Graph-context,0.432586,0.939332,0.063123,0.784457,0.230769,0.517241,0.051084,0.568966,0.0,12903,58
+2,Firefox Backdoor -> Browser Extension,Aggregate baseline,0.449589,0.939687,0.183761,0.847291,0.116147,0.672131,0.028329,0.819672,0.005155,35281,61
+3,Firefox Backdoor -> Browser Extension,Graph-context,0.331569,0.981786,0.1673,0.854679,0.11898,0.688525,0.030595,0.885246,0.001649,35281,61
