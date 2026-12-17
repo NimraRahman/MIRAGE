@@ -1,6 +1,5 @@
 # Limitations and future work
 
-## What I have not solved yet
 
 1. **Dataset scope.** I evaluate two historical THEIA_E3 attack campaigns. I have not tested generalisation to other hosts, operating systems, datasets or attack families.
 2. **Non-standard benign sampling.** My recorded training sample uses 3–5 April 2018, while the published ORTHRUS training period is 2–8 April. My extraction reported zero events on 2, 6, 7 and 8 April. I need to resolve this discrepancy before making a direct benchmark comparison.
@@ -17,7 +16,7 @@
 13. **No deployment.** I have not implemented live Linux/eBPF monitoring, process termination, kernel-level prevention or production endpoint protection.
 14. **Reproducibility.** I preserved notebook outputs, but I have not independently rerun the experiments as part of repository preparation. My requirements are version ranges rather than a historical lockfile.
 
-## What I plan to work on next
+## Future Possible Direction
 
 ### Benchmark and dataset protocol
 - Re-run THEIA_E3 with the exact documented PIDSMaker split and label variant.
