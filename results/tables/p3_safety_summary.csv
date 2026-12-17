@@ -1,0 +1,7 @@
+telemetry_condition,policy,benign_false_action_rate,known_malicious_process_capture_rate,abstention_rate,notes
+Clean telemetry,No supervisor,0.000825,0.760096,0.000000,"Baseline decision policy."
+Clean telemetry,Heuristic gate,0.000515,0.667390,0.000000,"Slightly lower benign false-action rate, with lower malicious capture."
+Clean telemetry,Strict safety supervisor,0.000000,0.010638,0.977583,"Near-always-abstaining; zero observed benign false action does not make this a useful policy."
+30% events missing,No supervisor,,0.361919,0.000000,"Benign false-action rate not included in this summary."
+30% events missing,Heuristic gate,,0.279418,0.000000,"Benign false-action rate not included in this summary."
+30% events missing,Strict safety supervisor,,0.000000,1.000000,"Abstains on all high-risk candidates in this condition."
