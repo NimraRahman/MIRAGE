@@ -33,7 +33,7 @@ I have kept two earlier reference notebooks in [notebooks/archive/](notebooks/ar
 
 These experiments measure different tasks. I do not combine their metrics into one MIRAGE performance score.
 
-## Contribution Summary of Prototype
+##  Contribution Summary of Prototype
 
 I developed MIRAGE as a multi-track research prototype to examine several stages of provenance-guided intrusion recognition and experimental cyber defence. Its real-data THEIA_E3 track and synthetic PPO track are separate experiments; they do not form a single deployed or end-to-end defence system.
 
