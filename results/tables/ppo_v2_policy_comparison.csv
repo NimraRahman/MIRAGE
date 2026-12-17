@@ -1,0 +1,6 @@
+policy,mean_return_all,attacker_compromise_rate,attacker_containment_rate,attacker_survival_to_horizon_rate,mean_final_attack_progress_pct,mean_attacker_return,mean_decoy_interactions_per_attack,mean_containment_attempts_per_attack,benign_intervention_rate_per_step,benign_intervention_ci95_low,benign_intervention_ci95_high,benign_false_termination_rate,mean_benign_return,attacker_episodes,benign_episodes
+No defense,-17.44,1.000,0.000,0.000,100.0,-24.05,0.00,0.0000,0.000,0.000000,0.000000,0.000,9.00,80,20
+Random,2.24,0.025,0.975,0.000,47.1,7.05,1.48,3.3125,0.654,0.631492,0.859977,1.000,-17.02,80,20
+Static deception,-21.20,1.000,0.000,0.000,100.0,-21.14,5.26,0.0000,0.630,0.604444,0.653333,0.000,-21.41,80,20
+Rule-based,8.05,0.000,1.000,0.000,37.2,15.90,0.01,1.0000,0.545,0.478821,0.603328,1.000,-23.38,80,20
+MIRAGE PPO,27.33,0.025,0.725,0.250,84.3,37.73,2.34,0.7250,0.166,0.151143,0.241196,1.000,-14.25,80,20
