@@ -16,7 +16,7 @@ The repository also documents a **separate synthetic PPO cyber-deception simulat
 
 ## Repository status
 
-The connected repository initially contained only its README and MIT licence. This documentation branch adds the research description and experiment summaries. The original executable Colab notebooks, Python source files, raw prediction outputs, and original plots still need to be recovered from the experiment environment and added. See [Code and reproducibility status](docs/code-and-reproducibility-status.md).
+The original public repository initially contained only its README and MIT licence. This preparation branch now adds the recovered THEIA_E3 notebook and Python script, the earlier PPO reference notebook and script, recorded P1/PPO CSVs, the preserved PPO v2 run log, summary tables, and research documentation. The exact PPO v2 source that generated the 500-episode results and the original full P2/V4/P3 raw outputs and plots were not recovered. See [Code and reproducibility status](docs/code-and-reproducibility-status.md).
 
 ## Project at a glance
 
