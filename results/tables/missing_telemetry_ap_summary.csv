@@ -1,0 +1,6 @@
+missing_event_fraction,aggregate_random_forest_ap,graph_context_random_forest_ap,repetitions_per_fold,protocol_note
+0.00,0.504745,0.382078,1,"Baseline; run once."
+0.15,0.323408,0.225913,3,"Random event deletion; three repetitions per fold."
+0.30,0.180539,0.109645,3,"Random event deletion; three repetitions per fold."
+0.50,0.089670,0.065599,3,"Random event deletion; three repetitions per fold."
+0.70,0.040161,0.036352,3,"Random event deletion; three repetitions per fold."
