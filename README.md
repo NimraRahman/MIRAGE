@@ -160,6 +160,16 @@ This is a static graph-removal experiment. It does not yet enforce time-respecti
 
 The strict supervisor avoided observed benign false actions in this evaluation, but it abstained on nearly all cases and captured very few known malicious processes. This is not a successful practical safety mechanism.
 
+## Summary-derived figures
+
+The following SVG charts were generated from the recorded experiment summary values. They are new visual summaries, **not** the original plots exported by the Colab runs:
+
+- [P1 mean cross-campaign metrics](results/figures/p1_mean_metrics.svg)
+- [P1 average precision under missing telemetry](results/figures/missing_telemetry_ap.svg)
+- [P2 labelled-source precision by K](results/figures/p2_source_selection_precision.svg)
+- [P3 intervention safety trade-off](results/figures/p3_safety_tradeoff.svg)
+- [V4 static graph disconnection](results/figures/v4_static_disconnection.svg)
+
 ## Separate PPO cyber-deception simulation
 
 The synthetic PPO experiment used Gymnasium and Stable-Baselines3. The recorded run used 131,072 training timesteps, eight parallel environments, and a 45-step episode horizon. The reported evaluation covered 500 episodes across five policy types and five simulated scenarios.
