@@ -1,0 +1,627 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+=====================================================================================
+MIRAGE v2 — ADAPTIVE CYBER-DECEPTION
+=====================================================================================
+Training timesteps: 131072
+Parallel environments: 8
+Episode horizon: 45
+Evaluation episodes per scenario: 20
+
+[1/7] Validating Gymnasium environment...
+Environment validation passed.
+
+[2/7] Creating parallel environments...
+
+[3/7] Training MIRAGE PPO...
+Training timesteps: 131072
+Using cpu device
+/usr/local/lib/python3.13/dist-packages/jupyter_client/session.py:203: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  return datetime.utcnow().replace(tzinfo=utc)
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 13.2        |
+|    ep_rew_mean          | 7.07        |
+| time/                   |             |
+|    fps                  | 2048        |
+|    iterations           | 4           |
+|    time_elapsed         | 3           |
+|    total_timesteps      | 8192        |
+| train/                  |             |
+|    approx_kl            | 0.013938714 |
+|    clip_fraction        | 0.159       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.31       |
+|    explained_variance   | 0.482       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 19.7        |
+|    n_updates            | 30          |
+|    policy_gradient_loss | -0.0203     |
+|    value_loss           | 38          |
+-----------------------------------------
+/usr/local/lib/python3.13/dist-packages/jupyter_client/session.py:203: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  return datetime.utcnow().replace(tzinfo=utc)
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 15.7        |
+|    ep_rew_mean          | 10.2        |
+| time/                   |             |
+|    fps                  | 1819        |
+|    iterations           | 8           |
+|    time_elapsed         | 9           |
+|    total_timesteps      | 16384       |
+| train/                  |             |
+|    approx_kl            | 0.015765442 |
+|    clip_fraction        | 0.135       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.11       |
+|    explained_variance   | 0.637       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 23.2        |
+|    n_updates            | 70          |
+|    policy_gradient_loss | -0.0206     |
+|    value_loss           | 46.2        |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 19.1        |
+|    ep_rew_mean          | 12.7        |
+| time/                   |             |
+|    fps                  | 1892        |
+|    iterations           | 12          |
+|    time_elapsed         | 12          |
+|    total_timesteps      | 24576       |
+| train/                  |             |
+|    approx_kl            | 0.007975516 |
+|    clip_fraction        | 0.0614      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.84       |
+|    explained_variance   | 0.727       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 20          |
+|    n_updates            | 110         |
+|    policy_gradient_loss | -0.017      |
+|    value_loss           | 35          |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 22.2        |
+|    ep_rew_mean          | 18.9        |
+| time/                   |             |
+|    fps                  | 1938        |
+|    iterations           | 16          |
+|    time_elapsed         | 16          |
+|    total_timesteps      | 32768       |
+| train/                  |             |
+|    approx_kl            | 0.009428737 |
+|    clip_fraction        | 0.072       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.727      |
+|    explained_variance   | 0.719       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 14.8        |
+|    n_updates            | 150         |
+|    policy_gradient_loss | -0.0135     |
+|    value_loss           | 36.3        |
+-----------------------------------------
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 21.5         |
+|    ep_rew_mean          | 17.8         |
+| time/                   |              |
+|    fps                  | 1879         |
+|    iterations           | 20           |
+|    time_elapsed         | 21           |
+|    total_timesteps      | 40960        |
+| train/                  |              |
+|    approx_kl            | 0.0072338115 |
+|    clip_fraction        | 0.0639       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.661       |
+|    explained_variance   | 0.69         |
+|    learning_rate        | 0.0003       |
+|    loss                 | 26.9         |
+|    n_updates            | 190          |
+|    policy_gradient_loss | -0.0134      |
+|    value_loss           | 52.5         |
+------------------------------------------
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 22.6         |
+|    ep_rew_mean          | 21           |
+| time/                   |              |
+|    fps                  | 1914         |
+|    iterations           | 24           |
+|    time_elapsed         | 25           |
+|    total_timesteps      | 49152        |
+| train/                  |              |
+|    approx_kl            | 0.0059988853 |
+|    clip_fraction        | 0.0697       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.616       |
+|    explained_variance   | 0.618        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 25.4         |
+|    n_updates            | 230          |
+|    policy_gradient_loss | -0.0117      |
+|    value_loss           | 60.1         |
+------------------------------------------
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 21.8         |
+|    ep_rew_mean          | 18.4         |
+| time/                   |              |
+|    fps                  | 1935         |
+|    iterations           | 28           |
+|    time_elapsed         | 29           |
+|    total_timesteps      | 57344        |
+| train/                  |              |
+|    approx_kl            | 0.0073289126 |
+|    clip_fraction        | 0.0697       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.589       |
+|    explained_variance   | 0.753        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 11.2         |
+|    n_updates            | 270          |
+|    policy_gradient_loss | -0.0129      |
+|    value_loss           | 29.9         |
+------------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 24.1        |
+|    ep_rew_mean          | 21.9        |
+| time/                   |             |
+|    fps                  | 1898        |
+|    iterations           | 32          |
+|    time_elapsed         | 34          |
+|    total_timesteps      | 65536       |
+| train/                  |             |
+|    approx_kl            | 0.005544456 |
+|    clip_fraction        | 0.0502      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.585      |
+|    explained_variance   | 0.669       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 27.2        |
+|    n_updates            | 310         |
+|    policy_gradient_loss | -0.011      |
+|    value_loss           | 50.8        |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 22.6        |
+|    ep_rew_mean          | 20.6        |
+| time/                   |             |
+|    fps                  | 1917        |
+|    iterations           | 36          |
+|    time_elapsed         | 38          |
+|    total_timesteps      | 73728       |
+| train/                  |             |
+|    approx_kl            | 0.006035766 |
+|    clip_fraction        | 0.0427      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.552      |
+|    explained_variance   | 0.654       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 17          |
+|    n_updates            | 350         |
+|    policy_gradient_loss | -0.0121     |
+|    value_loss           | 55.8        |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 21.9        |
+|    ep_rew_mean          | 19.6        |
+| time/                   |             |
+|    fps                  | 1930        |
+|    iterations           | 40          |
+|    time_elapsed         | 42          |
+|    total_timesteps      | 81920       |
+| train/                  |             |
+|    approx_kl            | 0.009355348 |
+|    clip_fraction        | 0.0715      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.558      |
+|    explained_variance   | 0.682       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 18.8        |
+|    n_updates            | 390         |
+|    policy_gradient_loss | -0.011      |
+|    value_loss           | 41.1        |
+-----------------------------------------
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 23.8         |
+|    ep_rew_mean          | 21.5         |
+| time/                   |              |
+|    fps                  | 1908         |
+|    iterations           | 44           |
+|    time_elapsed         | 47           |
+|    total_timesteps      | 90112        |
+| train/                  |              |
+|    approx_kl            | 0.0059664417 |
+|    clip_fraction        | 0.0477       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.548       |
+|    explained_variance   | 0.645        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 30.3         |
+|    n_updates            | 430          |
+|    policy_gradient_loss | -0.0124      |
+|    value_loss           | 64.4         |
+------------------------------------------
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 24.1         |
+|    ep_rew_mean          | 23.3         |
+| time/                   |              |
+|    fps                  | 1916         |
+|    iterations           | 48           |
+|    time_elapsed         | 51           |
+|    total_timesteps      | 98304        |
+| train/                  |              |
+|    approx_kl            | 0.0076594832 |
+|    clip_fraction        | 0.0717       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.568       |
+|    explained_variance   | 0.748        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 20.8         |
+|    n_updates            | 470          |
+|    policy_gradient_loss | -0.0145      |
+|    value_loss           | 36.4         |
+------------------------------------------
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 25.6         |
+|    ep_rew_mean          | 24.1         |
+| time/                   |              |
+|    fps                  | 1929         |
+|    iterations           | 52           |
+|    time_elapsed         | 55           |
+|    total_timesteps      | 106496       |
+| train/                  |              |
+|    approx_kl            | 0.0047311764 |
+|    clip_fraction        | 0.0431       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.548       |
+|    explained_variance   | 0.765        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 21.1         |
+|    n_updates            | 510          |
+|    policy_gradient_loss | -0.0111      |
+|    value_loss           | 38.1         |
+------------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 24.5        |
+|    ep_rew_mean          | 20.6        |
+| time/                   |             |
+|    fps                  | 1923        |
+|    iterations           | 56          |
+|    time_elapsed         | 59          |
+|    total_timesteps      | 114688      |
+| train/                  |             |
+|    approx_kl            | 0.005824239 |
+|    clip_fraction        | 0.0415      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.532      |
+|    explained_variance   | 0.728       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 13.7        |
+|    n_updates            | 550         |
+|    policy_gradient_loss | -0.0125     |
+|    value_loss           | 39.7        |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 26.7        |
+|    ep_rew_mean          | 27.1        |
+| time/                   |             |
+|    fps                  | 1920        |
+|    iterations           | 60          |
+|    time_elapsed         | 63          |
+|    total_timesteps      | 122880      |
+| train/                  |             |
+|    approx_kl            | 0.007107389 |
+|    clip_fraction        | 0.0699      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.502      |
+|    explained_variance   | 0.783       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 20.7        |
+|    n_updates            | 590         |
+|    policy_gradient_loss | -0.0129     |
+|    value_loss           | 30          |
+-----------------------------------------
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 24.9      |
+|    ep_rew_mean          | 19.4      |
+| time/                   |           |
+|    fps                  | 1931      |
+|    iterations           | 64        |
+|    time_elapsed         | 67        |
+|    total_timesteps      | 131072    |
+| train/                  |           |
+|    approx_kl            | 0.0048295 |
+|    clip_fraction        | 0.0358    |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -0.423    |
+|    explained_variance   | 0.767     |
+|    learning_rate        | 0.0003    |
+|    loss                 | 26.7      |
+|    n_updates            | 630       |
+|    policy_gradient_loss | -0.01     |
+|    value_loss           | 45.1      |
+---------------------------------------
+
+PPO training completed.
+Saved model: /content/mirage_v2_results/mirage_v2_ppo_policy.zip
+Actual timesteps: 131072
+Mean episode return (all training episodes): 16.78
+Mean return (last 20 episodes): 18.58
+Completed training episodes: 6276
+
+[4/7] Plotting learning curve...
+
+Saved: /content/mirage_v2_results/mirage_v2_training_curve.png
+
+[5/7] Running five narrated MIRAGE episodes...
+
+====================================================================================================
+POLICY: MIRAGE PPO | SCENARIO: aggressive | SEED: 20281210
+====================================================================================================
+t=01 | event=process / metadata enumeration              | risk= 0/10 | chain= 1/10 | action=Deploy Honeyfile         | progress=  1.8% | reward=  2.93 -> DECOY ENGAGEMENT / INTELLIGENCE
+t=02 | event=process / metadata enumeration              | risk= 1/10 | chain= 1/10 | action=Monitor / Observe        | progress=  7.5% | reward=  0.04
+t=03 | event=process / metadata enumeration              | risk= 1/10 | chain= 1/10 | action=Monitor / Observe        | progress= 13.9% | reward=  0.04
+t=04 | event=sensitive-file read                         | risk= 2/10 | chain= 4/10 | action=Monitor / Observe        | progress= 20.6% | reward=  0.04
+t=05 | event=sensitive-file read                         | risk= 3/10 | chain= 4/10 | action=Monitor / Observe        | progress= 25.9% | reward=  0.04
+t=06 | event=sensitive-file read                         | risk= 4/10 | chain= 4/10 | action=Deploy Honeyfile         | progress= 31.2% | reward= -0.55
+t=07 | event=outbound network connection                 | risk= 6/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 33.6% | reward=  1.13 -> THROTTLING APPLIED
+t=08 | event=outbound network connection                 | risk= 7/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 36.4% | reward=  1.24 -> THROTTLING APPLIED
+t=09 | event=outbound network connection                 | risk= 7/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 39.2% | reward=  1.27 -> THROTTLING APPLIED
+t=10 | event=outbound network connection                 | risk= 9/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 42.1% | reward=  1.30 -> THROTTLING APPLIED
+t=11 | event=outbound network connection                 | risk= 6/10 | chain= 4/10 | action=Deploy Honeyfile         | progress= 44.5% | reward=  3.10 -> DECOY ENGAGEMENT / INTELLIGENCE
+t=12 | event=outbound network connection                 | risk= 7/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 47.3% | reward=  1.27 -> THROTTLING APPLIED
+t=13 | event=outbound network connection                 | risk= 7/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 50.0% | reward=  1.20 -> THROTTLING APPLIED
+t=14 | event=privilege-boundary probing                  | risk= 9/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 52.4% | reward=  1.15 -> THROTTLING APPLIED
+t=15 | event=privilege-boundary probing                  | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 54.9% | reward=  1.16 -> THROTTLING APPLIED
+t=16 | event=privilege-boundary probing                  | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 58.0% | reward=  1.35 -> THROTTLING APPLIED
+t=17 | event=privilege-boundary probing                  | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 60.8% | reward=  1.25 -> THROTTLING APPLIED
+t=18 | event=privilege-boundary probing                  | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 63.5% | reward=  1.23 -> THROTTLING APPLIED
+t=19 | event=privilege-boundary probing                  | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 66.4% | reward=  1.29 -> THROTTLING APPLIED
+t=20 | event=privilege-boundary probing                  | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 69.0% | reward=  1.20 -> THROTTLING APPLIED
+t=21 | event=file staging / modification                 | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 71.5% | reward=  1.17 -> THROTTLING APPLIED
+t=22 | event=file staging / modification                 | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 74.5% | reward=  1.30 -> THROTTLING APPLIED
+t=23 | event=bulk file operation / encryption preparation | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 77.4% | reward=  1.29 -> THROTTLING APPLIED
+t=24 | event=bulk file operation / encryption preparation | risk=10/10 | chain= 7/10 | action=Contain Process          | progress= 77.4% | reward= 12.00 -> CONTAINMENT SUCCESS
+----------------------------------------------------------------------------------------------------
+SUMMARY | status=CONTAINED | return=37.43 | compromised=False | contained=True | false_termination=False | decoy_interactions=2 | final_progress=77.4%
+
+====================================================================================================
+POLICY: MIRAGE PPO | SCENARIO: stealthy | SEED: 20281211
+====================================================================================================
+t=01 | event=process / metadata enumeration              | risk= 0/10 | chain= 1/10 | action=Deploy Honeyfile         | progress=  4.1% | reward= -0.55
+t=02 | event=process / metadata enumeration              | risk= 0/10 | chain= 1/10 | action=Monitor / Observe        | progress=  8.4% | reward=  0.04
+t=03 | event=process / metadata enumeration              | risk= 0/10 | chain= 1/10 | action=Monitor / Observe        | progress= 12.1% | reward=  0.04
+t=04 | event=process / metadata enumeration              | risk= 1/10 | chain= 1/10 | action=Deploy Honeyfile         | progress= 16.9% | reward= -0.55
+t=05 | event=sensitive-file read                         | risk= 3/10 | chain= 4/10 | action=Monitor / Observe        | progress= 21.2% | reward=  0.04
+t=06 | event=process / metadata enumeration              | risk= 3/10 | chain= 4/10 | action=Deploy Honeyfile         | progress= 25.5% | reward= -0.85
+t=07 | event=process / metadata enumeration              | risk= 2/10 | chain= 4/10 | action=Monitor / Observe        | progress= 29.6% | reward=  0.04
+t=08 | event=sensitive-file read                         | risk= 4/10 | chain= 6/10 | action=Monitor / Observe        | progress= 33.2% | reward=  0.04
+t=09 | event=outbound network connection                 | risk= 7/10 | chain= 9/10 | action=Throttle Resource Use    | progress= 34.9% | reward=  0.90 -> THROTTLING APPLIED
+t=10 | event=outbound network connection                 | risk= 7/10 | chain= 9/10 | action=Throttle Resource Use    | progress= 36.9% | reward=  1.00 -> THROTTLING APPLIED
+t=11 | event=outbound network connection                 | risk= 8/10 | chain= 9/10 | action=Deploy Honeyfile         | progress= 40.8% | reward= -0.55
+t=12 | event=outbound network connection                 | risk= 8/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 42.8% | reward=  1.01 -> THROTTLING APPLIED
+t=13 | event=outbound network connection                 | risk= 8/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 44.7% | reward=  0.96 -> THROTTLING APPLIED
+t=14 | event=outbound network connection                 | risk= 8/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 46.6% | reward=  0.99 -> THROTTLING APPLIED
+t=15 | event=outbound network connection                 | risk= 6/10 | chain= 4/10 | action=Deploy Honeyfile         | progress= 48.1% | reward=  2.79 -> DECOY ENGAGEMENT / INTELLIGENCE
+t=16 | event=process / metadata enumeration              | risk= 5/10 | chain= 2/10 | action=Throttle Resource Use    | progress= 52.7% | reward= -0.90
+t=17 | event=privilege-boundary probing                  | risk= 9/10 | chain= 5/10 | action=Throttle Resource Use    | progress= 54.9% | reward=  1.06 -> THROTTLING APPLIED
+t=18 | event=process / metadata enumeration              | risk= 8/10 | chain= 5/10 | action=Throttle Resource Use    | progress= 56.7% | reward=  0.96 -> THROTTLING APPLIED
+t=19 | event=privilege-boundary probing                  | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 58.7% | reward=  1.00 -> THROTTLING APPLIED
+t=20 | event=privilege-boundary probing                  | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 60.7% | reward=  1.01 -> THROTTLING APPLIED
+t=21 | event=privilege-boundary probing                  | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 62.7% | reward=  1.01 -> THROTTLING APPLIED
+t=22 | event=privilege-boundary probing                  | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 64.4% | reward=  0.92 -> THROTTLING APPLIED
+t=23 | event=process / metadata enumeration              | risk=10/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 66.5% | reward=  1.06 -> THROTTLING APPLIED
+t=24 | event=privilege-boundary probing                  | risk=10/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 68.5% | reward=  1.01 -> THROTTLING APPLIED
+t=25 | event=file staging / modification                 | risk=10/10 | chain= 9/10 | action=Throttle Resource Use    | progress= 70.2% | reward=  0.93 -> THROTTLING APPLIED
+t=26 | event=process / metadata enumeration              | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 72.3% | reward=  1.02 -> THROTTLING APPLIED
+t=27 | event=process / metadata enumeration              | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 74.2% | reward=  0.98 -> THROTTLING APPLIED
+t=28 | event=file staging / modification                 | risk=10/10 | chain= 9/10 | action=Throttle Resource Use    | progress= 76.0% | reward=  0.96 -> THROTTLING APPLIED
+t=29 | event=file staging / modification                 | risk=10/10 | chain= 9/10 | action=Deploy Honeyfile         | progress= 77.6% | reward=  2.84 -> DECOY ENGAGEMENT / INTELLIGENCE
+t=30 | event=file staging / modification                 | risk=10/10 | chain= 9/10 | action=Throttle Resource Use    | progress= 79.7% | reward=  1.05 -> THROTTLING APPLIED
+t=31 | event=process / metadata enumeration              | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 81.7% | reward=  1.00 -> THROTTLING APPLIED
+t=32 | event=file staging / modification                 | risk=10/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 83.7% | reward=  1.01 -> THROTTLING APPLIED
+t=33 | event=process / metadata enumeration              | risk=10/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 85.6% | reward=  1.00 -> THROTTLING APPLIED
+t=34 | event=bulk file operation / encryption preparation | risk=10/10 | chain= 9/10 | action=Throttle Resource Use    | progress= 87.3% | reward=  0.90 -> THROTTLING APPLIED
+t=35 | event=bulk file operation / encryption preparation | risk=10/10 | chain= 7/10 | action=Contain Process          | progress= 87.3% | reward= 12.00 -> CONTAINMENT SUCCESS
+----------------------------------------------------------------------------------------------------
+SUMMARY | status=CONTAINED | return=36.16 | compromised=False | contained=True | false_termination=False | decoy_interactions=2 | final_progress=87.3%
+
+====================================================================================================
+POLICY: MIRAGE PPO | SCENARIO: opportunistic | SEED: 20281212
+====================================================================================================
+t=01 | event=process / metadata enumeration              | risk= 0/10 | chain= 1/10 | action=Deploy Honeyfile         | progress=  1.6% | reward=  2.83 -> DECOY ENGAGEMENT / INTELLIGENCE
+t=02 | event=process / metadata enumeration              | risk= 0/10 | chain= 1/10 | action=Monitor / Observe        | progress=  7.3% | reward=  0.04
+t=03 | event=process / metadata enumeration              | risk= 1/10 | chain= 1/10 | action=Monitor / Observe        | progress= 13.3% | reward=  0.04
+t=04 | event=sensitive-file read                         | risk= 3/10 | chain= 4/10 | action=Monitor / Observe        | progress= 19.2% | reward=  0.04
+t=05 | event=sensitive-file read                         | risk= 3/10 | chain= 4/10 | action=Monitor / Observe        | progress= 23.9% | reward=  0.04
+t=06 | event=sensitive-file read                         | risk= 4/10 | chain= 4/10 | action=Deploy Honeyfile         | progress= 29.0% | reward= -0.55
+t=07 | event=sensitive-file read                         | risk= 5/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 31.4% | reward=  1.11 -> THROTTLING APPLIED
+t=08 | event=outbound network connection                 | risk= 6/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 33.9% | reward=  1.16 -> THROTTLING APPLIED
+t=09 | event=outbound network connection                 | risk= 8/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 36.5% | reward=  1.22 -> THROTTLING APPLIED
+t=10 | event=outbound network connection                 | risk= 8/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 38.7% | reward=  1.07 -> THROTTLING APPLIED
+t=11 | event=outbound network connection                 | risk= 8/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 41.1% | reward=  1.12 -> THROTTLING APPLIED
+t=12 | event=outbound network connection                 | risk= 8/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 43.2% | reward=  1.05 -> THROTTLING APPLIED
+t=13 | event=outbound network connection                 | risk= 8/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 45.2% | reward=  1.02 -> THROTTLING APPLIED
+t=14 | event=outbound network connection                 | risk= 8/10 | chain= 4/10 | action=Deploy Honeyfile         | progress= 47.1% | reward=  2.96 -> DECOY ENGAGEMENT / INTELLIGENCE
+t=15 | event=outbound network connection                 | risk= 7/10 | chain= 1/10 | action=Throttle Resource Use    | progress= 53.0% | reward= -0.90
+t=16 | event=privilege-boundary probing                  | risk= 8/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 55.4% | reward=  1.12 -> THROTTLING APPLIED
+t=17 | event=privilege-boundary probing                  | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 57.8% | reward=  1.14 -> THROTTLING APPLIED
+t=18 | event=outbound network connection                 | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 60.1% | reward=  1.11 -> THROTTLING APPLIED
+t=19 | event=privilege-boundary probing                  | risk=10/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 62.6% | reward=  1.14 -> THROTTLING APPLIED
+t=20 | event=sensitive-file read                         | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 65.1% | reward=  1.18 -> THROTTLING APPLIED
+t=21 | event=privilege-boundary probing                  | risk=10/10 | chain= 9/10 | action=Throttle Resource Use    | progress= 67.4% | reward=  1.09 -> THROTTLING APPLIED
+t=22 | event=privilege-boundary probing                  | risk=10/10 | chain= 9/10 | action=Throttle Resource Use    | progress= 70.0% | reward=  1.21 -> THROTTLING APPLIED
+t=23 | event=file staging / modification                 | risk=10/10 | chain=10/10 | action=Throttle Resource Use    | progress= 72.4% | reward=  1.12 -> THROTTLING APPLIED
+t=24 | event=file staging / modification                 | risk=10/10 | chain=10/10 | action=Throttle Resource Use    | progress= 74.8% | reward=  1.14 -> THROTTLING APPLIED
+t=25 | event=file staging / modification                 | risk=10/10 | chain=10/10 | action=Throttle Resource Use    | progress= 77.0% | reward=  1.06 -> THROTTLING APPLIED
+t=26 | event=file staging / modification                 | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 79.4% | reward=  1.13 -> THROTTLING APPLIED
+t=27 | event=file staging / modification                 | risk=10/10 | chain= 7/10 | action=Monitor / Observe        | progress= 84.2% | reward=  0.04
+t=28 | event=sensitive-file read                         | risk=10/10 | chain= 5/10 | action=Throttle Resource Use    | progress= 86.3% | reward=  1.03 -> THROTTLING APPLIED
+t=29 | event=outbound network connection                 | risk=10/10 | chain= 8/10 | action=Throttle Resource Use    | progress= 88.9% | reward=  1.19 -> THROTTLING APPLIED
+t=30 | event=bulk file operation / encryption preparation | risk=10/10 | chain= 8/10 | action=Contain Process          | progress= 88.9% | reward= 12.00 -> CONTAINMENT SUCCESS
+----------------------------------------------------------------------------------------------------
+SUMMARY | status=CONTAINED | return=38.96 | compromised=False | contained=True | false_termination=False | decoy_interactions=2 | final_progress=88.9%
+
+====================================================================================================
+POLICY: MIRAGE PPO | SCENARIO: low_and_slow_unseen | SEED: 20281213
+====================================================================================================
+t=01 | event=process / metadata enumeration              | risk= 1/10 | chain= 1/10 | action=Deploy Honeyfile         | progress=  0.9% | reward=  2.53 -> DECOY ENGAGEMENT / INTELLIGENCE
+t=02 | event=process / metadata enumeration              | risk= 0/10 | chain= 1/10 | action=Monitor / Observe        | progress=  4.1% | reward=  0.04
+t=03 | event=process / metadata enumeration              | risk= 1/10 | chain= 1/10 | action=Monitor / Observe        | progress=  7.1% | reward=  0.04
+t=04 | event=process / metadata enumeration              | risk= 1/10 | chain= 1/10 | action=Monitor / Observe        | progress=  9.6% | reward=  0.04
+t=05 | event=process / metadata enumeration              | risk= 0/10 | chain= 1/10 | action=Monitor / Observe        | progress= 12.3% | reward=  0.04
+t=06 | event=sensitive-file read                         | risk= 2/10 | chain= 4/10 | action=Monitor / Observe        | progress= 15.6% | reward=  0.04
+t=07 | event=sensitive-file read                         | risk= 3/10 | chain= 4/10 | action=Monitor / Observe        | progress= 18.5% | reward=  0.04
+t=08 | event=sensitive-file read                         | risk= 4/10 | chain= 4/10 | action=Deploy Honeyfile         | progress= 19.7% | reward=  2.65 -> DECOY ENGAGEMENT / INTELLIGENCE
+t=09 | event=sensitive-file read                         | risk= 5/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 21.0% | reward=  0.81 -> THROTTLING APPLIED
+t=10 | event=process / metadata enumeration              | risk= 4/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 24.2% | reward= -0.90
+t=11 | event=sensitive-file read                         | risk= 7/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 25.6% | reward=  0.83 -> THROTTLING APPLIED
+t=12 | event=sensitive-file read                         | risk= 6/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 27.0% | reward=  0.84 -> THROTTLING APPLIED
+t=13 | event=sensitive-file read                         | risk= 6/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 28.5% | reward=  0.85 -> THROTTLING APPLIED
+t=14 | event=sensitive-file read                         | risk= 5/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 29.9% | reward=  0.81 -> THROTTLING APPLIED
+t=15 | event=process / metadata enumeration              | risk= 5/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 31.2% | reward=  0.82 -> THROTTLING APPLIED
+t=16 | event=process / metadata enumeration              | risk= 5/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 32.7% | reward=  0.84 -> THROTTLING APPLIED
+t=17 | event=outbound network connection                 | risk= 7/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 33.8% | reward=  0.76 -> THROTTLING APPLIED
+t=18 | event=process / metadata enumeration              | risk= 7/10 | chain= 5/10 | action=Throttle Resource Use    | progress= 35.0% | reward=  0.75 -> THROTTLING APPLIED
+t=19 | event=outbound network connection                 | risk= 8/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 36.3% | reward=  0.79 -> THROTTLING APPLIED
+t=20 | event=outbound network connection                 | risk= 9/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 37.7% | reward=  0.84 -> THROTTLING APPLIED
+t=21 | event=process / metadata enumeration              | risk= 9/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 38.9% | reward=  0.77 -> THROTTLING APPLIED
+t=22 | event=process / metadata enumeration              | risk= 8/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 40.1% | reward=  0.77 -> THROTTLING APPLIED
+t=23 | event=outbound network connection                 | risk=10/10 | chain= 8/10 | action=Throttle Resource Use    | progress= 41.5% | reward=  0.83 -> THROTTLING APPLIED
+t=24 | event=outbound network connection                 | risk= 9/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 42.9% | reward=  0.81 -> THROTTLING APPLIED
+t=25 | event=outbound network connection                 | risk= 9/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 44.1% | reward=  0.78 -> THROTTLING APPLIED
+t=26 | event=outbound network connection                 | risk= 8/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 45.5% | reward=  0.81 -> THROTTLING APPLIED
+t=27 | event=outbound network connection                 | risk= 9/10 | chain= 4/10 | action=Deploy Honeyfile         | progress= 46.4% | reward=  2.55 -> DECOY ENGAGEMENT / INTELLIGENCE
+t=28 | event=process / metadata enumeration              | risk= 8/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 47.9% | reward=  0.85 -> THROTTLING APPLIED
+t=29 | event=process / metadata enumeration              | risk= 8/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 49.1% | reward=  0.76 -> THROTTLING APPLIED
+t=30 | event=privilege-boundary probing                  | risk=10/10 | chain= 5/10 | action=Throttle Resource Use    | progress= 50.5% | reward=  0.81 -> THROTTLING APPLIED
+t=31 | event=process / metadata enumeration              | risk=10/10 | chain= 5/10 | action=Throttle Resource Use    | progress= 51.7% | reward=  0.77 -> THROTTLING APPLIED
+t=32 | event=privilege-boundary probing                  | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 52.9% | reward=  0.77 -> THROTTLING APPLIED
+t=33 | event=privilege-boundary probing                  | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 54.3% | reward=  0.83 -> THROTTLING APPLIED
+t=34 | event=privilege-boundary probing                  | risk=10/10 | chain= 7/10 | action=Throttle Resource Use    | progress= 55.5% | reward=  0.78 -> THROTTLING APPLIED
+t=35 | event=privilege-boundary probing                  | risk=10/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 56.8% | reward=  0.80 -> THROTTLING APPLIED
+t=36 | event=privilege-boundary probing                  | risk=10/10 | chain= 6/10 | action=Throttle Resource Use    | progress= 58.3% | reward=  0.86 -> THROTTLING APPLIED
+t=37 | event=privilege-boundary probing                  | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 59.5% | reward=  0.76 -> THROTTLING APPLIED
+t=38 | event=privilege-boundary probing                  | risk=10/10 | chain= 4/10 | action=Throttle Resource Use    | progress= 60.7% | reward=  0.76 -> THROTTLING APPLIED
+t=39 | event=privilege-boundary probing                  | risk=10/10 | chain= 1/10 | action=Deploy Honeyfile         | progress= 61.9% | reward=  2.66 -> DECOY ENGAGEMENT / INTELLIGENCE
+t=40 | event=privilege-boundary probing                  | risk=10/10 | chain= 1/10 | action=Throttle Resource Use    | progress= 65.1% | reward= -0.90
+t=41 | event=privilege-boundary probing                  | risk=10/10 | chain= 1/10 | action=Deploy Honeyfile         | progress= 68.1% | reward= -0.85
+t=42 | event=process / metadata enumeration              | risk=10/10 | chain= 2/10 | action=Throttle Resource Use    | progress= 71.0% | reward= -0.90
+t=43 | event=file staging / modification                 | risk=10/10 | chain= 5/10 | action=Throttle Resource Use    | progress= 72.5% | reward=  0.86 -> THROTTLING APPLIED
+t=44 | event=file staging / modification                 | risk=10/10 | chain= 5/10 | action=Throttle Resource Use    | progress= 73.7% | reward=  0.76 -> THROTTLING APPLIED
+t=45 | event=file staging / modification                 | risk=10/10 | chain= 5/10 | action=Deploy Honeyfile         | progress= 76.7% | reward=  1.95 -> DECOY ENGAGEMENT / INTELLIGENCE
+----------------------------------------------------------------------------------------------------
+SUMMARY | status=SURVIVED_TO_TIME_LIMIT | return=33.11 | compromised=False | contained=False | false_termination=False | decoy_interactions=4 | final_progress=76.7%
+
+====================================================================================================
+POLICY: MIRAGE PPO | SCENARIO: benign | SEED: 20281214
+====================================================================================================
+t=01 | event=sensitive-file read                         | risk= 1/10 | chain= 1/10 | action=Deploy Honeyfile         | progress=  0.0% | reward= -0.90
+t=02 | event=process / metadata enumeration              | risk= 2/10 | chain= 2/10 | action=Monitor / Observe        | progress=  0.0% | reward=  0.20
+t=03 | event=sensitive-file read                         | risk= 3/10 | chain= 4/10 | action=Monitor / Observe        | progress=  0.0% | reward=  0.20
+t=04 | event=sensitive-file read                         | risk= 4/10 | chain= 4/10 | action=Deploy Honeyfile         | progress=  0.0% | reward= -0.90
+t=05 | event=sensitive-file read                         | risk= 5/10 | chain= 4/10 | action=Throttle Resource Use    | progress=  0.0% | reward= -2.00
+t=06 | event=routine maintenance activity                | risk= 5/10 | chain= 4/10 | action=Throttle Resource Use    | progress=  0.0% | reward= -2.00
+t=07 | event=sensitive-file read                         | risk= 5/10 | chain= 4/10 | action=Throttle Resource Use    | progress=  0.0% | reward= -2.00
+t=08 | event=process / metadata enumeration              | risk= 5/10 | chain= 4/10 | action=Throttle Resource Use    | progress=  0.0% | reward= -2.00
+t=09 | event=bulk file operation / encryption preparation | risk= 7/10 | chain= 7/10 | action=Contain Process          | progress=  0.0% | reward=-15.00 -> FALSE TERMINATION
+----------------------------------------------------------------------------------------------------
+SUMMARY | status=FALSE_TERMINATION | return=-24.40 | compromised=False | contained=False | false_termination=True | decoy_interactions=0 | final_progress=0.0%
+
+[6/7] Comparing defensive policies...
+Total evaluation episodes: 500
+
+================================================================================================================
+MIRAGE v2 — POLICY COMPARISON
+================================================================================================================
+/usr/local/lib/python3.13/dist-packages/jupyter_client/session.py:203: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  return datetime.utcnow().replace(tzinfo=utc)
+ 	policy	mean_return_all	attacker_compromise_rate	compromise_ci95_low	compromise_ci95_high	attacker_containment_rate	containment_ci95_low	containment_ci95_high	attacker_survival_to_horizon_rate	mean_final_attack_progress	mean_attacker_return	mean_decoy_interactions_per_attack	mean_containment_attempts_per_attack	benign_intervention_rate_per_step	benign_intervention_ci95_low	benign_intervention_ci95_high	benign_false_termination_rate	mean_benign_return	n_attacker_episodes	n_benign_episodes
+0	No defense	-17.44	100.0%	1.000000	1.000000	0.0%	0.000000	0.000000	0.0%	100.0%	-24.05	0.00	0.000000	0.0%	0.000000	0.000000	0.0%	9.00	80	20
+1	Random	2.24	2.5%	0.000000	0.062500	97.5%	0.937500	1.000000	0.0%	47.1%	7.05	1.48	3.312500	65.4%	0.631492	0.859977	100.0%	-17.02	80	20
+2	Static deception	-21.20	100.0%	1.000000	1.000000	0.0%	0.000000	0.000000	0.0%	100.0%	-21.14	5.26	0.000000	63.0%	0.604444	0.653333	0.0%	-21.41	80	20
+3	Rule-based	8.05	0.0%	0.000000	0.000000	100.0%	1.000000	1.000000	0.0%	37.2%	15.90	0.01	1.000000	54.5%	0.478821	0.603328	100.0%	-23.38	80	20
+4	MIRAGE PPO	27.33	2.5%	0.000000	0.062500	72.5%	0.625000	0.825000	25.0%	84.3%	37.73	2.34	0.725000	16.6%	0.151143	0.241196	100.0%	-14.25	80	20
+
+[7/7] Creating research comparison graphs...
+
+
+
+====================================================================================================
+MIRAGE v2 — EXECUTION COMPLETE
+====================================================================================================
+model                    : /content/mirage_v2_results/mirage_v2_ppo_policy.zip
+training_history_csv     : /content/mirage_v2_results/mirage_v2_training_history.csv
+episode_results_csv      : /content/mirage_v2_results/mirage_v2_episode_level_results.csv
+comparison_csv           : /content/mirage_v2_results/mirage_v2_policy_comparison.csv
+narrated_episodes_csv    : /content/mirage_v2_results/mirage_v2_narrated_episodes.csv
+training_plot            : /content/mirage_v2_results/mirage_v2_training_curve.png
+comparison_plot          : /content/mirage_v2_results/mirage_v2_policy_comparison.png
+scenario_plot            : /content/mirage_v2_results/mirage_v2_scenario_compromise.png
+research_report          : /content/mirage_v2_results/mirage_v2_research_summary.json
+
+RESEARCH INTERPRETATION
+1. Lower attacker compromise rate is desirable.
+2. Higher explicit containment rate is desirable.
+3. Lower benign intervention and false-termination rates are desirable.
+4. Survival to the episode horizon must not be confused with containment.
+5. Compare policies on matching scenario seeds.
+6. Report uncertainty intervals rather than relying on a single reward.
+7. Do not claim live OS or eBPF effectiveness from this simulation.
+
+NEXT RESEARCH PHASE
+
+    Replace the synthetic event generator with a replay adapter for timestamped
+    OS provenance records collected in a controlled Linux testbed.
+
+    Proposed architecture:
+
+    Linux provenance telemetry
+            |
+            v
+    eBPF event collection
+            |
+            v
+    User-space provenance processing
+            |
+            v
+    MIRAGE PPO policy engine
+            |
+            v
+    Safety-checked enforcement supervisor
+            |
+            +---- Decoy filesystem / FUSE service
+            |
+            +---- cgroup v2 resource control
+            |
+            +---- Explicitly authorized process containment
+
+    Important:
+    bpf_override_return is not a generic mechanism for serving arbitrary fake
+    file contents. Decoy file delivery requires a separate filesystem/service
+    design. Resource throttling and process containment also require their
+    appropriate enforcement mechanisms.
+    
+
+MIRAGE v2 finished.
+All results are stored in: /content/mirage_v2_results
+/usr/local/lib/python3.13/dist-packages/jupyter_client/session.py:203: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  return datetime.utcnow().replace(tzinfo=utc)
+/usr/local/lib/python3.13/dist-packages/jupyter_client/session.py:203: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  return datetime.utcnow().replace(tzinfo=utc)
