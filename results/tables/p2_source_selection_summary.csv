@@ -1,0 +1,8 @@
+# Summary transcribed from the recorded MIRAGE run notes; source precision is not path-level precision.
+fold,training_campaign,evaluation_campaign,K,labelled_source_precision,time_consistent_path_records,notes
+1,Browser Extension,Firefox Backdoor,10,1.00,716,4 file handoffs; 716 path records per K in this fold
+1,Browser Extension,Firefox Backdoor,25,0.76,716,4 file handoffs; 716 path records per K in this fold
+1,Browser Extension,Firefox Backdoor,50,0.48,716,4 file handoffs; 716 path records per K in this fold
+2,Firefox Backdoor,Browser Extension,10,0.00,0,No resource-mediated paths reported at K=10
+2,Firefox Backdoor,Browser Extension,25,0.32,25295,5 file handoffs
+2,Firefox Backdoor,Browser Extension,50,0.64,25329,27 file handoffs
