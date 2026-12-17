@@ -31,6 +31,21 @@ I have kept two earlier reference notebooks in [notebooks/archive/](notebooks/ar
 
 These experiments measure different tasks. I do not combine their metrics into one MIRAGE performance score.
 
+## Summary of my contributions
+
+I developed MIRAGE as a multi-track research prototype to examine several stages of provenance-guided intrusion recognition and experimental cyber defence. Its real-data THEIA_E3 track and synthetic PPO track are separate experiments; they do not form a single deployed or end-to-end defence system.
+
+| Contribution | What I implemented and evaluated | Recorded evidence and qualification |
+|---|---|---|
+| **Cross-campaign provenance attribution** | I compared aggregate and graph-context engineered features using Random Forest models. | Graph context increased ROC-AUC from **0.9402 to 0.9606**, increased Recall@5% from **0.7029 to 0.7271**, and reduced the separate benign-process FPR from **0.002578 to 0.000825** (about a **68% relative reduction**). Average Precision decreased from 0.5047 to 0.3821, so graph context did not improve every metric. |
+| **Evaluation under incomplete telemetry** | I tested attribution performance while randomly removing increasing fractions of recorded events. | Aggregate AP declined from **0.5047 to 0.0402** at 70% event loss; graph-context AP declined from 0.3821 to 0.0364. This measures random event deletion, not correlated outages or adversarial telemetry suppression. |
+| **Resource-mediated path investigation** | I explored process-to-process relationships through process, file and network-flow records. | Labelled-source precision at K=10/25/50 was **1.00/0.76/0.48** in Fold 1 and **0.00/0.32/0.64** in Fold 2. These are source-selection results, not path-level precision; complete edge-level causal ground truth is unavailable. |
+| **Counterfactual graph analysis** | I examined static directed-graph reachability after removing selected candidate nodes from an offline graph copy. | **298/300 (99.33%)** and **300/300 (100%)** sampled pairs became disconnected for the two tested candidates. These results describe static reachability changes, not real-world containment or prevention. |
+| **Defensive intervention safety** | I compared no-supervisor, heuristic and strict-gate policies using malicious-process capture, benign false actions and abstention. | The no-supervisor policy captured **76.01%** of known malicious processes with a **0.0825%** benign false-action rate. The strict gate recorded **0%** benign false actions but captured only **1.06%** of malicious processes and abstained **97.76%** of the time. This exposes a safety-versus-coverage trade-off. |
+| **Synthetic adaptive cyber-deception** | In a separate Gymnasium simulator, I evaluated a PPO policy choosing among simulated monitoring, deception, throttling and containment actions. | The recorded PPO v2 evaluation reported **72.5% containment** and **2.5% compromise**, but also **100% benign false termination**. These synthetic results do not establish effectiveness on real operating systems. |
+
+Taken together, these experiments provide a broad empirical investigation of provenance attribution, incomplete telemetry, graph-based investigation and defensive decision-making. They also identify current limitations in attribution precision, telemetry resilience, path-level validation and benign-system safety.
+
 ## Main recorded results
 
 I transcribed the figures below from the saved project result files and notebook outputs. I have not performed a new end-to-end rerun as part of preparing this repository.
