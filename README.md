@@ -33,6 +33,18 @@ The original public repository initially contained only its README and MIT licen
 | Evaluation style | Cross-campaign offline evaluation and synthetic simulation |
 | Current status | Exploratory research prototype; not live or production-ready |
 
+## Start here: code and notebooks
+
+The main Colab notebook and source are available in this branch:
+
+- [Main THEIA_E3 notebook](notebooks/MIRAGE_THEIA_E3_Complete_Pipeline.ipynb) — P1, missing telemetry, resource-mediated P2, V4, and P3.
+- [THEIA_E3 Python script](scripts/theia_e3_pipeline.py) — Python export of the main pipeline.
+- [Earlier PPO notebook](notebooks/MIRAGE_PPO_Simulator_Earlier_Reference.ipynb) — synthetic PPO reference implementation.
+- [Earlier PPO Python script](scripts/ppo_simulator_earlier_reference.py) — Python export of that earlier notebook.
+- [Dependency lists](requirements/) — separate package lists for the empirical pipeline and PPO reference.
+
+The THEIA_E3 notebook is designed for Google Colab and downloads the pinned dataset snapshot. Read [dataset and protocol notes](docs/dataset-and-protocol.md) before running it. The recovered earlier PPO notebook does **not** reproduce the later PPO v2 policy-comparison results; the exact PPO v2 generating source remains missing.
+
 ## Research design
 
 The project contains one research prototype with several connected experiments. These are experimental components of MIRAGE, not separate products.
