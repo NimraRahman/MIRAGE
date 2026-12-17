@@ -1,6 +1,6 @@
 # Comparing MIRAGE with recent provenance research
 
-I present MIRAGE as **one complete research prototype row**. I group my P1, missing-telemetry, P2, V4, P3 and PPO results in that one row. I list published papers and benchmark systems separately.
+I present MIRAGE in comparison to related recent published papers.
 
 | Work / prototype | Main task and techniques | Dataset | Results and statistics | Comparability |
 |---|---|---|---|---|
@@ -11,4 +11,4 @@ I present MIRAGE as **one complete research prototype row**. I group my P1, miss
 | **PIDSMaker leaderboard v1 (2026)** | Standardised provenance/network IDS benchmarking, preprocessing, labels, metrics, tuning and reproducibility. | Nine datasets, including THEIA_E3. | Mean ADP across nine datasets: Velox + SPIDER=0.713; ORTHRUS=0.700; Velox=0.614. | ADP is a benchmark-specific metric, not my MIRAGE AP/F1. The leaderboard's tuned values use test labels and should be interpreted as an optimistic tuned benchmark. |
 | **SDTED (2025)** | Causality-preserving graph-structure evaluation using Structure and Depth Preserving Tree Edit Distance. | DARPA Engagement attack scenarios. | Introduces a graph-structure similarity measure; no directly comparable detector AP/F1 score. | I include SDTED as a methodological comparator for provenance-graph reconstruction quality, not as a detector result. |
 
-**How to read this table:** I do not treat it as a common leaderboard. My P1 is a sampled node-ranking task with separately measured benign FPR; ORTHRUS reports thresholded attribution metrics on a different test population; MotifTrace evaluates stage/path reconstruction; PIDSMaker ADP is a benchmark-specific metric; SDTED compares graph structure; and my PPO experiment uses a synthetic simulator. I do not rank these values as directly interchangeable.
+
