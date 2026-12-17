@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local data and temporary outputs
+data/
+datasets/
+tmp/
+temp/
+*.tmp
+
+# Model weights and large run archives (publish deliberately when appropriate)
+*.zip
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.onnx
+
+# Operating-system files
+.DS_Store
+Thumbs.db
