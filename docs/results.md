@@ -1,12 +1,12 @@
 # MIRAGE results
 
-## Interpretation
+## How I report the results
 
-MIRAGE is one prototype, but the experiments target different outcomes. No overall MIRAGE accuracy or combined score is computed. The result tables in `results/tables/` preserve the individual metrics.
+I developed MIRAGE as one prototype, but its experiments target different outcomes. I do not calculate an overall MIRAGE accuracy or combined score. The result tables in `results/tables/` preserve the individual metrics.
 
-## P1 — cross-campaign attribution
+## P1 — Cross-campaign attribution
 
-The empirical evaluation uses two directions: Browser Extension → Firefox Backdoor and Firefox Backdoor → Browser Extension.
+I evaluate two directions: Browser Extension → Firefox Backdoor and Firefox Backdoor → Browser Extension.
 
 | Training → test | Model | AP | ROC-AUC | F1 | Balanced accuracy | Precision@1% | Recall@1% | Precision@5% | Recall@5% | Benign-process FPR |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -27,7 +27,7 @@ Mean values:
 | Recall@5% | 0.7029 | **0.7271** |
 | Benign-process FPR | 0.002578 | **0.000825** |
 
-The Random Forest models use engineered features. The graph-context model adds engineered graph context; it is not a GNN. Graph context raises mean ROC-AUC and Recall@5% slightly, but reduces mean AP and F1. Precision among the top 5% of nodes remains low.
+I use engineered features with both Random Forest models. For the graph-context model, I add engineered graph-context features; I do not use a GNN. In these folds, graph context raises mean ROC-AUC and Recall@5% slightly, but reduces mean AP and F1. Precision among the top 5% of nodes remains low.
 
 ## Missing-telemetry stress test
 
@@ -39,29 +39,29 @@ The Random Forest models use engineered features. The graph-context model adds e
 | 50% | 0.0897 | 0.0656 |
 | 70% | 0.0402 | 0.0364 |
 
-This is random event deletion. It is not a simulation of realistic correlated, type-dependent, temporal or adversarial telemetry loss. The 0% baseline was run once; non-zero rates were repeated three times per fold.
+I randomly delete events for this stress test. It does not simulate realistic correlated, type-dependent, temporal or adversarial telemetry loss. I ran the 0% baseline once and repeated non-zero rates three times per fold.
 
-## P2 — resource-mediated path investigation
+## P2 — Resource-mediated path investigation
 
-P2 builds process-to-process path records through process clone, file handoff and network-flow handoff relationships. Source nodes are selected by model score, then audited against available node-level labels.
+For P2, I build process-to-process path records through process clone, file handoff and network-flow handoff relationships. I select source nodes by model score, then audit them against the available node-level labels.
 
 | Fold | Training → test | Labelled-source precision K=10 | K=25 | K=50 | Deduplicated path records |
 |---|---|---:|---:|---:|---:|
 | 1 | Browser Extension → Firefox Backdoor | 1.00 | 0.76 | 0.48 | 716 |
 | 2 | Firefox Backdoor → Browser Extension | 0.00 | 0.32 | 0.64 | 25,329 |
 
-Labelled-source precision is the overlap of selected source nodes with the supplied ground truth. It is not path-level precision, edge-level recall, or proof that every generated path is malicious. Candidate absence from the label set does not prove benign behaviour.
+Labelled-source precision measures the overlap of selected source nodes with the supplied ground truth. It is not path-level precision, edge-level recall, or proof that every generated path is malicious. A candidate's absence from the label set does not prove benign behaviour.
 
-## V4 — counterfactual graph reachability
+## V4 — Counterfactual graph reachability
 
 | Candidate | Previously reachable sampled pairs | Disconnected after node removal | Structural disruption |
 |---|---:|---:|---:|
 | 284406 | 300 | 298 | 99.33% |
 | 216933 | 300 | 300 | 100% |
 
-V4 removes a candidate node from a copy of the directed graph and measures sampled source-target reachability. The procedure is static and does not enforce timestamp-ordered alternative routes. Graph disconnection is not real process termination, containment, or evidence of avoided malicious activity.
+For V4, I remove a candidate node from a copy of the directed graph and measure sampled source-target reachability. The procedure is static and does not enforce timestamp-ordered alternative routes. Graph disconnection is not real process termination, containment, or evidence of avoided malicious activity.
 
-## P3 — safety gate
+## P3 — Safety gate
 
 | Policy | Known malicious-process capture | Benign false-action rate | Abstention |
 |---|---:|---:|---:|
@@ -69,11 +69,11 @@ V4 removes a candidate node from a copy of the directed graph and measures sampl
 | Heuristic gate | 66.74% | 0.0515% | 0% |
 | Strict supervisor | 1.06% | 0% | 97.76% |
 
-The strict gate's zero observed benign false-action rate comes with very low capture and near-universal abstention. The result reveals an overly conservative decision rule, not a solved intervention-safety problem.
+My strict gate's zero observed benign false-action rate comes with very low capture and near-universal abstention. I interpret this as an overly conservative decision rule, not a solved intervention-safety problem.
 
-## PPO v2 — synthetic simulator
+## PPO v2 — Synthetic simulator
 
-The saved experiment used 131,072 training timesteps, eight parallel environments, 45-step episodes, five policies, five scenarios and 20 evaluation episodes per policy/scenario (500 policy/scenario evaluations).
+My saved experiment used 131,072 training timesteps, eight parallel environments, 45-step episodes, five policies, five scenarios and 20 evaluation episodes per policy/scenario (500 policy/scenario evaluations).
 
 | Policy | Attacker compromise | Attacker containment | Survival to horizon | Benign intervention per step | Benign false termination |
 |---|---:|---:|---:|---:|---:|
@@ -83,8 +83,8 @@ The saved experiment used 131,072 training timesteps, eight parallel environment
 | Rule-based | 0% | 100% | 0% | 54.5% | 100% |
 | MIRAGE PPO | 2.5% | 72.5% | 25% | 16.6% | 100% |
 
-For MIRAGE PPO, mean final attacker progress was 84.3%. The 100% benign false-termination rate is a severe safety failure in the synthetic test. The evaluation does not support a claim of live operating-system protection.
+For MIRAGE PPO, I recorded mean final attacker progress of 84.3%. The 100% benign false-termination rate is a severe safety failure in this synthetic test. These results do not support a claim of live operating-system protection.
 
 ## Limits on comparison
 
-The P1 metrics, P2 source overlap, V4 reachability, P3 safety rates, and synthetic PPO outcomes describe different tasks and denominators. Published work also uses different splits, labels, populations and metric definitions. The values are not a common leaderboard and should not be combined into one score.
+My P1 metrics, P2 source overlap, V4 reachability, P3 safety rates and synthetic PPO outcomes describe different tasks and denominators. Published work also uses different splits, labels, populations and metric definitions. I do not treat these values as a common leaderboard or combine them into one score.
