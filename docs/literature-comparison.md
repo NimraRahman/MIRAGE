@@ -51,4 +51,4 @@ Source: https://doi.org/10.1016/j.cose.2025.104578
 
 ## My current research position
 
-The evidence I have recorded supports MIRAGE as an exploratory prototype with cross-campaign node ranking, resource-mediated path analysis, static graph counterfactuals, safety-gate experiments and a separate synthetic PPO test. It does not establish state-of-the-art superiority or a novel causal-path reconstruction algorithm. My strongest next evaluation steps are protocol alignment with PIDSMaker, repeated and confidence-interval-backed telemetry experiments, time-respecting path analysis and a safety supervisor evaluated with a calibrated risk-coverage curve.
+The evidence I have recorded supports MIRAGE as an exploratory prototype with cross-campaign node ranking, resource-mediated path analysis, static graph counterfactuals, safety-gate experiments and a separate synthetic PPO test. 
