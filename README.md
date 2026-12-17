@@ -3,6 +3,8 @@
 
 I developed MIRAGE to explore how operating-system provenance records can support attack attribution, resource-mediated path investigation, counterfactual graph analysis and safer defensive decisions. I also built a separate experimental track to study adaptive cyber-deception using Proximal Policy Optimization (PPO) in a synthetic simulator.
 
+My main contributions are a cross-campaign provenance-attribution evaluation; stress-testing attribution under incomplete telemetry; investigating resource-mediated process paths; examining static graph counterfactuals; and evaluating the safety trade-offs of defensive intervention policies. In the real-data attribution experiments, the graph-context Random Forest achieved a ROC-AUC of **0.9606** compared with **0.9402** for the aggregate model, improved Recall@5% from **0.7029 to 0.7271**, and reduced the separate benign-process false-positive rate from **0.002578 to 0.000825**. However, its Average Precision decreased from **0.5047 to 0.3821**. In my separate synthetic PPO experiment, the policy achieved **72.5% containment**, but also recorded **100% benign false termination**. These results summarise both the prototype's measured contributions and the limitations that remain.
+
 I used two separate tracks because they use different data and evaluate different things:
 
 - **Real-data provenance track:** offline analysis of the PIDSMaker THEIA_E3 dataset.
