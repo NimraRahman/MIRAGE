@@ -1,74 +1,65 @@
 # Code and reproducibility status
 
-## What is currently in this GitHub repository
+## Files now included on this documentation branch
 
-The original public repository contained:
+The following recovered original research materials have been added:
 
-- `README.md`
-- `LICENSE`
+| Path | Contents | Reproducibility note |
+|---|---|---|
+| `notebooks/MIRAGE_THEIA_E3_Complete_Pipeline.ipynb` | Main one-code-cell THEIA_E3 pipeline covering attribution, missing telemetry, resource-mediated P2, V4, and P3 | Recovered notebook; not rerun during repository preparation |
+| `scripts/theia_e3_pipeline.py` | Python export of the same main pipeline | Recovered source; not rerun end-to-end during repository preparation |
+| `notebooks/MIRAGE_PPO_Simulator_Earlier_Reference.ipynb` | Earlier synthetic PPO simulator notebook | Earlier reference configuration, not PPO v2 |
+| `scripts/ppo_simulator_earlier_reference.py` | Python export of the earlier PPO notebook | Does not generate the separately recorded v2 metrics |
+| `results/experiment_logs/ppo_v2_console_output_2026-12-10.log` | Preserved log of the 131,072-timestep, 500-evaluation-episode v2 run | Evidence of recorded run output; not executable source |
+| `results/tables/p1_cross_campaign_metrics.csv` | Recorded P1 fold-level metrics | Summary output |
+| `results/tables/ppo_v2_policy_comparison.csv` | Recorded PPO v2 policy comparison | Summary output |
+| `results/tables/research_comparison.csv` | Consolidated research comparison | Literature summary; not a benchmark run |
 
-The documentation branch adds project summaries and experiment descriptions.
+Additional CSVs in `results/tables/` record the missing-telemetry, P2, V4, and P3 summaries transcribed from the experiment record. They are explicitly marked as summaries rather than raw per-node or per-path exports.
 
-## What is not yet included
+## What is still missing
 
-The connected repository did not contain the original executable materials. The following still need to be recovered from the original Google Colab and Google Drive experiment folders:
+- The exact PPO v2 Python/Colab source that generated the 131,072-timestep and 500-episode results.
+- Full raw P2 resource-path output tables and all candidate-level event/path records.
+- Full V4 source-target pair lists and per-pair counterfactual outputs.
+- Full P3 per-process prediction/decision outputs.
+- Per-node P1 scores/predictions and model artefacts, where appropriate for release.
+- Original experiment plots and figure files.
+- A historical package lockfile or exact dependency-version manifest.
+- Complete run manifests for every experiment, including per-seed details and all thresholds.
 
-- full THEIA_E3 Colab notebook;
-- full THEIA_E3 Python source (if maintained separately);
-- full PPO v2 notebook/source that generated the reported v2 results;
-- exact dependency versions and environment manifest;
-- configuration files, random seeds, and dataset revision;
-- per-node prediction files and model artefacts, where suitable for release;
-- P2 candidate/path output tables;
-- complete V4 candidate-pair and counterfactual output tables;
-- P3 evaluation output tables;
-- original PPO v2 console log and policy comparison file;
-- generated result plots.
+## Important distinction for the PPO files
 
-Do not upload replacement code and claim that it generated historical results unless it has actually been rerun and verified.
+The included PPO notebook and Python export are an earlier reference implementation with 30,000 timesteps, one `DummyVecEnv` environment, a 40-step horizon, and five narrated evaluation cases. They are **not** the source code for the later v2 result table.
 
-## Recovery checklist
+The separate v2 console log records 131,072 timesteps, eight parallel environments, a 45-step horizon, and 500 policy/scenario evaluation episodes. Do not claim the earlier PPO code reproduces the v2 figures.
 
-- [ ] Export the original THEIA_E3 Colab notebook as `.ipynb`.
-- [ ] Export the notebook as `.py` if useful.
-- [ ] Export the original PPO v2 Colab notebook.
-- [ ] Recover the PPO v2 source matching the recorded v2 metrics.
-- [ ] Download the actual CSV files from the run output folders.
-- [ ] Export the original PNG/PDF plots.
-- [ ] Save Python, PyTorch, scikit-learn, pandas, NumPy, NetworkX, Gymnasium, and Stable-Baselines3 versions as applicable.
-- [ ] Save the Hugging Face dataset repository and exact revision.
-- [ ] Save random seeds and sampling parameters.
-- [ ] Remove credentials, personal paths, access tokens, and private information.
-- [ ] Test notebook execution in a clean Colab runtime where feasible.
-- [ ] Update documentation to distinguish fully reproduced results from historical summary values.
+## Validation performed during repository preparation
+
+- The recovered THEIA_E3 Python file passed Python syntax compilation.
+- The recovered earlier PPO Python file passed Python syntax compilation.
+- Both recovered notebooks passed JSON parsing / notebook-structure checks.
+- These checks do not prove that the notebooks complete successfully against the remote dataset or that all historical numbers can be regenerated.
+
+## Recovery and release checklist
+
+- [x] Add the original THEIA_E3 Colab notebook.
+- [x] Add the recovered THEIA_E3 Python export.
+- [x] Add the earlier PPO reference notebook and Python export.
+- [x] Add the saved PPO v2 console log.
+- [x] Add the recorded P1 and PPO v2 comparison CSV files.
+- [x] Add summary CSVs for missing telemetry, P2, V4, and P3.
+- [ ] Recover the exact PPO v2 generating source or rerun and document a new v2 implementation.
+- [ ] Recover the complete P2/V4/P3 raw output files and original plots.
+- [ ] Capture exact package versions, Python version, runtime/hardware, and seeds.
+- [ ] Test the THEIA_E3 notebook end-to-end in a clean Colab runtime.
+- [ ] Reconcile the missing training dates and benchmark sampling protocol.
+- [ ] Remove credentials, personal paths, tokens, and private information from all additional files before upload.
 
 ## Why source recovery matters
 
-A results table is not sufficient for reproducibility. A reader needs the actual code, dataset revision, preprocessing, labels, split, random seeds, model configuration, and output files. This repository must not claim that all experiments can be reproduced until those materials are present.
+A results table is not sufficient for full reproducibility. Readers need the executable code, dataset revision, preprocessing, labels, split, random seeds, model configuration, package versions, and corresponding output files. This branch makes the currently recovered artefacts available and labels missing materials explicitly; it does not claim complete reproducibility.
 
-## Recommended file layout after recovery
+## Data handling
 
-```text
-MIRAGE/
-├── README.md
-├── LICENSE
-├── CITATION.cff
-├── .gitignore
-├── notebooks/
-│   ├── MIRAGE_THEIA_E3.ipynb
-│   └── MIRAGE_PPO_v2.ipynb
-├── src/
-│   ├── theia_e3_pipeline.py
-│   └── ppo_simulator.py
-├── requirements/
-│   ├── theia_requirements.txt
-│   └── ppo_requirements.txt
-├── results/
-│   ├── tables/
-│   ├── figures/
-│   └── experiment_logs/
-├── docs/
-└── references/
-```
-
-Raw dataset files should not be added unless redistribution terms have been checked. A download/preparation script and dataset citation are preferable.
+Raw THEIA_E3 dataset files are not included. The notebook downloads the pinned dataset snapshot from the documented PIDSMaker dataset repository. Users must comply with the original dataset terms and must not commit access tokens, private logs, or unrelated personal data.
