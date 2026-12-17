@@ -3,7 +3,7 @@
 
 I developed MIRAGE to explore how operating-system provenance records can support attack attribution, resource-mediated path investigation, counterfactual graph analysis and safer defensive decisions. I also built a separate experimental track to study adaptive cyber-deception using Proximal Policy Optimization (PPO) in a synthetic simulator.
 
-I keep these two tracks separate because they use different data and evaluate different things:
+I used two separate tracks because they use different data and evaluate different things:
 
 - **Real-data provenance track:** offline analysis of the PIDSMaker THEIA_E3 dataset.
 - **Synthetic PPO track:** an in-memory Gymnasium environment. It is not trained on THEIA_E3 and does not control a real operating system.
