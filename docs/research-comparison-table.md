@@ -12,7 +12,7 @@ I present MIRAGE in comparison to related recent published papers.
 | **SDTED (2025)** | Causality-preserving graph-structure evaluation using Structure and Depth Preserving Tree Edit Distance. | DARPA Engagement attack scenarios. | Introduces a graph-structure similarity measure; no directly comparable detector AP/F1 score. | I include SDTED as a methodological comparator for provenance-graph reconstruction quality, not as a detector result. |
 
 
-## Where MIRAGE contributes something additional
+## Where MIRAGE contributes 
 
 | Research capability | ORTHRUS | MotifTrace | PIDSMaker | SDTED | MIRAGE |
 |---|---|---|---|---|---|
