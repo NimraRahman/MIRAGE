@@ -1,71 +1,175 @@
 # MIRAGE
 ### Provenance-Guided Threat Attribution and Experimental Cyber Defence
 
-MIRAGE is a research prototype that investigates how operating-system provenance records can support cyberattack attribution, resource-mediated attack-path analysis, and safer defensive decision-making. A related experimental strand studies adaptive cyber-deception using Proximal Policy Optimization (PPO) in a synthetic environment.
+**MIRAGE is one research prototype.** P1, P2, V4, P3 and PPO are experimental components within that project, not separate MIRAGE systems.
 
-This repository intentionally contains the three Colab notebooks supplied for the project, the project README, and the existing license. The notebooks preserve their saved outputs as the research record.
+MIRAGE explores how operating-system provenance records can support attack attribution, resource-mediated path investigation, counterfactual graph analysis and safer defensive decisions. A separate experimental track studies adaptive cyber-deception using Proximal Policy Optimization (PPO) in a synthetic simulator.
 
-## Repository contents
+The repository keeps the two research tracks clearly distinguished:
 
-| File | Purpose |
+- **Real-data provenance track:** offline analysis of the PIDSMaker THEIA_E3 dataset.
+- **Synthetic PPO track:** an in-memory Gymnasium environment. It is not trained on THEIA_E3 and does not control a real operating system.
+
+Neither track is a deployed Linux defence system.
+
+## Start here
+
+For the main real-data research pipeline, open **[`notebooks/MIRAGE_final_code_.ipynb`](notebooks/MIRAGE_final_code_.ipynb)**. Its saved outputs show P1, missing-telemetry experiments, resource-mediated P2, P3 and V4 reaching the final completion messages.
+
+For the separate synthetic reinforcement-learning experiment, open **[`notebooks/MIRAGE_Active_Defense_RL_Colab.ipynb`](notebooks/MIRAGE_Active_Defense_RL_Colab.ipynb)**.
+
+The original/earlier combined notebook **[`notebooks/MIRAGE T1.ipynb`](notebooks/MIRAGE%20T1.ipynb)** is retained as an experiment record. Its saved output includes a Hugging Face API `TypeError` in the dataset-download cell and a later V4 `NameError` caused by unavailable earlier-pipeline variables. It is not the recommended starting point.
+
+Two additional earlier reference notebooks are in [`notebooks/archive/`](notebooks/archive/). Their companion Python exports are in [`scripts/`](scripts/). The PPO reference script is explicitly not the source that generated the later PPO v2 results.
+
+## Research questions and components
+
+| Component | Research question / evaluation |
 |---|---|
-| [MIRAGE_final_code_.ipynb](MIRAGE_final_code_.ipynb) | Main corrected THEIA_E3 provenance-analysis notebook. Contains cross-campaign attribution (P1), missing-event experiments, resource-mediated provenance path analysis (P2), safety-supervisor experiments (P3), and V4 counterfactual graph intervention. Its saved output reports that the complete pipeline finished. |
-| [MIRAGE_Active_Defense_RL_Colab.ipynb](MIRAGE_Active_Defense_RL_Colab.ipynb) | PPO-based adaptive cyber-deception simulator using a synthetic, in-memory environment. Includes environment validation, training, a training-reward curve, and a five-scenario evaluation. |
-| [MIRAGE T1.ipynb](MIRAGE%20T1.ipynb) | Earlier combined notebook containing the synthetic PPO experiment and an earlier THEIA_E3 pipeline/P2/V4 analysis sequence. Some saved cells are incomplete; see the status note below. |
+| **P1 — Cross-campaign attribution** | Can an engineered-feature Random Forest trained on one THEIA_E3 attack campaign rank known malicious process nodes in the other campaign? How do aggregate and graph-context features compare? |
+| **Missing telemetry** | How does P1 attribution ranking change when randomly deleting increasing fractions of recorded events? |
+| **P2 — Resource-mediated paths** | Can observed process, file and network-flow relationships help investigate candidate process-to-process paths? |
+| **V4 — Counterfactual graph analysis** | How does static directed-graph reachability change when selected candidate nodes are removed from an offline graph copy? |
+| **P3 — Intervention safety** | How do no-supervisor, heuristic and strict safety-gate policies trade malicious-process capture against benign false actions and abstention? |
+| **PPO — Synthetic cyber-deception** | Can a PPO policy learn among monitoring, deception, resource throttling and simulated containment actions in a synthetic environment? |
 
-## Research components
+These metrics evaluate different tasks. **They must not be combined into one MIRAGE performance score.**
 
-### 1. Provenance-based threat attribution and analysis
+## Main recorded results
 
-The corrected pipeline in `MIRAGE_final_code_.ipynb` uses the PIDSMaker **THEIA_E3** provenance dataset and investigates three research questions:
+The figures below are transcribed from the saved project result files and notebook outputs. They are not the result of a new end-to-end rerun performed during repository preparation.
 
-- **P1 — Cross-campaign attribution:** evaluates whether process/provenance features help distinguish known attack processes across the Browser Extension and Firefox Backdoor campaigns. The notebook also simulates missing telemetry by deleting observed events.
-- **P2 — Resource-mediated provenance paths:** examines process-to-process relationships through shared files and network-flow nodes, then audits candidate processes using observed provenance paths.
-- **P3 — Safety-constrained decisions:** compares intervention decisions with and without a separate safety supervisor, including the rate at which the supervisor abstains.
+### P1 — Mean cross-campaign attribution
 
-The notebook also includes **V4 — Counterfactual provenance intervention**, which removes candidate nodes from copies of the observed provenance graphs and measures changes in sampled graph reachability.
+| Metric | Aggregate Random Forest | Graph-context Random Forest |
+|---|---:|---:|
+| Average Precision | **0.5047** | 0.3821 |
+| ROC-AUC | 0.9402 | **0.9606** |
+| F1 | **0.1228** | 0.1152 |
+| Balanced accuracy | 0.8191 | 0.8196 |
+| Precision@5% | 0.0405 | 0.0408 |
+| Recall@5% | 0.7029 | **0.7271** |
+| Benign-process FPR (separate benign test) | 0.002578 | **0.000825** |
 
-These are offline dataset and graph experiments. They do not terminate live processes or contain a real attack.
+Graph-context features do **not** improve mean Average Precision in these folds. The low Precision@5% is an important weakness despite the high ROC-AUC.
 
-### 2. Adaptive cyber-deception using PPO
+### Missing telemetry
 
-The PPO notebook defines a synthetic Gymnasium environment with simulated attacker behaviour and defensive actions such as monitoring, serving a decoy file, throttling resources, and terminating a simulated process. It validates the environment, trains a PPO policy, plots training rewards, and evaluates five scenarios.
+Aggregate AP declines from **0.5047 at 0% event loss to 0.0402 at 70% event loss**. The graph-context AP declines from 0.3821 to 0.0364. Non-zero dropout settings were repeated three times per fold; the 0% baseline was run once. This is a random event-deletion stress test, not a realistic model of correlated outage or adversarial sensor suppression.
 
-**Safety boundary:** the simulator uses in-memory Python state. It does not inspect or modify the Colab host, real operating-system processes, files, credentials, or network traffic. It is not a live endpoint-protection implementation.
+### P2 and V4
 
-The PPO simulator and the THEIA_E3 provenance pipeline are related strands of the MIRAGE research project, but they are separate experiments and are not presented as one integrated deployed system.
+P2 labelled-source precision at K=10/25/50 was Fold 1 **1.00/0.76/0.48** and Fold 2 **0.00/0.32/0.64**. The reported deduplicated path-record counts were 716 and 25,329 by fold. Labelled-source precision is not path-level precision or a complete causal-path detection score.
 
-## Which notebook should I open?
+V4 reported **298/300 (99.33%)** disconnected sampled pairs for candidate 284406 and **300/300 (100%)** for candidate 216933. These are static graph-reachability changes, not evidence that a real attack was prevented or a process was contained.
 
-Start with **`MIRAGE_final_code_.ipynb`** for the main provenance-based research pipeline (P1, P2, P3, and V4).
+### P3 — Safety trade-off
 
-Open **`MIRAGE_Active_Defense_RL_Colab.ipynb`** for the separate synthetic PPO cyber-deception simulator.
+| Policy | Malicious-process capture | Benign false-action rate | Abstention |
+|---|---:|---:|---:|
+| No supervisor | 76.01% | 0.0825% | 0% |
+| Heuristic gate | 66.74% | 0.0515% | 0% |
+| Strict supervisor | 1.06% | 0% | 97.76% |
 
-Use **`MIRAGE T1.ipynb`** as an earlier combined experiment record. In its saved output:
-- the THEIA_E3 download step stops with `TypeError: HfApi.dataset_info() got an unexpected keyword argument 'repo_type'`;
-- the later V4 cell reports a `NameError` because variables from the earlier pipeline are unavailable.
+The strict supervisor is too conservative in this recorded clean-telemetry result: it largely avoids false actions by abstaining almost all the time.
 
-These saved errors are documented rather than hidden. The corrected provenance workflow and its completed saved outputs are in `MIRAGE_final_code_.ipynb`.
+### PPO v2 — Synthetic simulation
 
-## Running the notebooks in Google Colab
+The recorded v2 run used 131,072 training timesteps, eight parallel environments and a 45-step horizon. Five policies were evaluated over five scenarios, with 20 episodes per policy/scenario (500 evaluations total).
 
-1. Open the notebook file above on GitHub.
-2. Click **Open in Colab** if the button is available, or open [Google Colab](https://colab.research.google.com/) and select **File → Open notebook → GitHub**.
-3. Select the `NimraRahman/MIRAGE` repository and choose the notebook.
-4. In Colab, select **File → Save a copy in Drive** before making changes or running a fresh experiment.
-5. Run cells in order. The provenance notebook downloads/loads THEIA_E3 and installs its required packages; the PPO notebook also installs its own packages.
+For MIRAGE PPO, the recorded results were **2.5% attacker compromise**, **72.5% containment**, **25% survival to the episode horizon**, **84.3% mean final attack progress**, **16.6% benign interventions per step**, and **100% benign false termination** in the benign evaluation episodes. This is a major safety failure; the simulator is synthetic and the figures do not establish real-world defence effectiveness.
 
-A fresh run may produce outputs and artifacts in the temporary Colab runtime. Files saved under `/content` are not automatically committed to this GitHub repository. Download any additional result files you intend to preserve and upload them explicitly.
+Full result tables are in [`results/tables/`](results/tables/), and the preserved v2 log is in [`results/experiment_logs/`](results/experiment_logs/).
 
-## Reproducibility and interpretation
+## Dataset and protocol
 
-- Saved notebook outputs are preserved as uploaded; they are not a guarantee that a fresh run will reproduce the same results in a new Colab runtime.
-- The notebooks have not been independently re-executed as part of this GitHub upload.
-- The THEIA_E3 missing-telemetry experiment simulates event deletion. It is not a complete model of realistic or adversarial telemetry loss.
-- Ground-truth labels and evaluation populations have limitations described in the provenance notebook. Interpret precision, recall, ranking, and attribution metrics in the context of the notebook's specific split and labels.
-- P2 and V4 analyse observed/offline provenance graphs. A candidate score or a change in graph reachability is not evidence that a real-world attack would be stopped.
-- The synthetic PPO simulator is not evidence of effectiveness on real operating-system telemetry.
+The real-data track uses the preprocessed **PIDSMaker THEIA_E3** dataset. The dataset publication lists approximately 44.4 million events and a 0.71 GB dataset artifact. MIRAGE's sampled run processed:
 
-## Scope
+| Split / campaign | Events processed | Graph nodes |
+|---|---:|---:|
+| Benign training sample (3–5 April 2018) | 240,000 | 54,263 |
+| Benign validation sample (9 April 2018) | 120,000 | 16,429 |
+| Benign test sample (13 April 2018) | 120,000 | 31,673 |
+| Browser Extension (12 April 2018) | 259,680 | 35,281 |
+| Firefox Backdoor (10 April 2018) | 223,029 | 12,903 |
 
-This repository is limited to the three supplied Colab notebooks and the documentation needed to explain them. It does not currently include raw THEIA_E3 dataset files, independently exported result tables, separate model files, or a live defence/deployment package.
+**Split discrepancy:** the published ORTHRUS protocol lists 2–8 April 2018 as its training period. The current MIRAGE extraction reported zero events for 2, 6, 7 and 8 April and sampled training data only from 3–5 April. The current results must therefore not be described as an exact reproduction of the published split. See [`docs/dataset-and-protocol.md`](docs/dataset-and-protocol.md).
+
+Raw THEIA_E3 data are not committed to this repository. The notebook retrieves the dataset from Hugging Face. Follow the dataset and third-party licence/terms.
+
+## Comparison with published research
+
+MIRAGE appears as **one row** in the comparison, with P1, missing telemetry, P2, V4, P3 and PPO grouped in the same cell. Published systems appear on separate rows.
+
+See:
+- [Research comparison table](docs/research-comparison-table.md)
+- [Machine-readable comparison CSV](results/tables/research_comparison.csv)
+- [Literature discussion and source links](docs/literature-comparison.md)
+
+These are task-specific measurements, not a common leaderboard: MIRAGE P1 uses sampled attack-window nodes and separate benign FPR; ORTHRUS reports standard test-population attribution; MotifTrace evaluates edge/path reconstruction; PIDSMaker reports its own benchmark metric; SDTED evaluates graph-structure similarity; PPO uses a synthetic simulator.
+
+## Repository map
+
+```text
+MIRAGE/
+├── README.md
+├── LICENSE
+├── CITATION.cff
+├── .gitignore
+├── requirements-theia.txt
+├── requirements-ppo.txt
+├── notebooks/
+│   ├── MIRAGE T1.ipynb
+│   ├── MIRAGE_Active_Defense_RL_Colab.ipynb
+│   ├── MIRAGE_final_code_.ipynb
+│   └── archive/
+│       ├── MIRAGE_THEIA_E3_Complete_Pipeline.ipynb
+│       └── MIRAGE_PPO_Simulator_Earlier_Reference.ipynb
+├── scripts/
+│   ├── theia_e3_pipeline.py
+│   └── ppo_simulator_earlier_reference.py
+├── docs/
+│   ├── methodology.md
+│   ├── dataset-and-protocol.md
+│   ├── results.md
+│   ├── research-comparison-table.md
+│   ├── literature-comparison.md
+│   ├── limitations-and-future-work.md
+│   └── code-and-reproducibility-status.md
+└── results/
+    ├── README.md
+    ├── tables/
+    ├── figures/
+    └── experiment_logs/
+```
+
+The SVG figures in this repository are **summary-derived visualisations** of the recorded tables. They are not claimed to be original plots exported from the experiment runtime. Notebook plots and rich outputs remain embedded in the notebooks.
+
+## Open in Google Colab
+
+1. Open a notebook file in GitHub.
+2. Choose **Open in Colab** (or visit [Google Colab](https://colab.research.google.com/) and choose **File → Open notebook → GitHub**).
+3. Select the `NimraRahman/MIRAGE` repository and the notebook.
+4. In Colab, use **File → Save a copy in Drive** before editing or running.
+5. Run cells in order in a fresh runtime. The later P2/V4 sections depend on earlier pipeline variables.
+
+New outputs saved under Colab's `/content` folder are temporary. Download any result files that should be preserved, then upload them explicitly to GitHub.
+
+## Reproducibility status and limitations
+
+- Notebook outputs are preserved as supplied; they have not been independently rerun as part of preparing this repository.
+- The exact PPO v2 Python source that generated the 131,072-timestep / 500-evaluation result table was not recovered. The included PPO Python export and archived notebook are an earlier reference implementation (30,000 timesteps, one environment, 40-step horizon, five narrated episodes), not a reproduction of v2.
+- The uploaded T1 notebook has a saved Hugging Face API error and an incomplete V4 cell. Use the final-code notebook for the primary provenance workflow.
+- P1 uses an engineered-feature Random Forest, not a GNN. Graph-context features are engineered features, not a graph-neural-network model.
+- P2 is exploratory path investigation without complete edge-level causal ground truth.
+- V4 uses static graph reachability and sampled pairs; it does not enforce timestamp-ordered alternative paths.
+- P3's strict gate abstains excessively.
+- PPO v2 has a 100% benign false-termination rate in its recorded benign evaluation; this is not a safe policy result.
+- The requirements files specify compatible version ranges, not a historical lockfile.
+- The repository does not contain raw datasets, complete per-node prediction exports, trained model weights, or a live endpoint-protection deployment.
+
+See [limitations and future work](docs/limitations-and-future-work.md) and [code/reproducibility status](docs/code-and-reproducibility-status.md).
+
+## Licence and citation
+
+The existing [LICENSE](LICENSE) file is retained. Check the dataset and third-party component terms separately before redistribution. Citation metadata are in [CITATION.cff](CITATION.cff).
