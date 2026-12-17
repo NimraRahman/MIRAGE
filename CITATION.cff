@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use or build on this research prototype, please cite the MIRAGE repository and identify the specific notebook, code version, and experiment used."
+title: "MIRAGE: Provenance-Guided Threat Attribution and Experimental Cyber Defence"
+version: "0.1.0"
+date-released: 2026-12-17
+repository-code: "https://github.com/NimraRahman/MIRAGE"
