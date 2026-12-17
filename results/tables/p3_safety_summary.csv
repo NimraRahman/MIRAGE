@@ -1,0 +1,8 @@
+# Summary transcribed from the recorded MIRAGE run notes.
+telemetry_condition,policy,benign_false_action_rate,known_malicious_process_capture,abstention_rate
+clean,no_supervisor,0.000825,0.760096,0
+clean,heuristic_gate,0.000515,0.667390,0
+clean,strict_supervisor,0,0.010638,0.977583
+30_percent_missing,no_supervisor,,0.361919,
+30_percent_missing,heuristic_gate,,0.279418,
+30_percent_missing,strict_supervisor,,0,1.0
