@@ -7,9 +7,6 @@
 | `notebooks/MIRAGE_final_code_.ipynb` | Valid notebook JSON; saved output includes the final P1–P3, P2 and V4 completion messages; no saved error output was identified in the inspected outputs. | My main provenance-analysis notebook and recommended starting point. |
 | `notebooks/MIRAGE_Active_Defense_RL_Colab.ipynb` | Valid notebook JSON; saved training and evaluation outputs are present. | My synthetic PPO reference notebook with a 5-episode narrated evaluation. |
 
-I removed the earlier `MIRAGE T1.ipynb` notebook because I do not need it in the main project. I have not treated it as a required part of the reproducibility record.
-
-I preserved the saved outputs in the notebooks I am keeping. I have not independently rerun either notebook end-to-end while preparing this repository.
 
 ## Python exports I recovered
 
