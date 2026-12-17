@@ -1,0 +1,7 @@
+# Dependencies for the earlier synthetic PPO reference implementation.
+# These are unpinned package names, not a historical lockfile.
+gymnasium
+stable-baselines3
+numpy
+matplotlib
+torch
