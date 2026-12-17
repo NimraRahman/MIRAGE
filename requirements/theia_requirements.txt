@@ -1,0 +1,12 @@
+# Dependencies imported/installed by scripts/theia_e3_pipeline.py.
+# These are unpinned package names, not a historical lockfile.
+duckdb
+huggingface_hub
+pyarrow
+pandas
+numpy
+scikit-learn
+matplotlib
+networkx
+requests
+joblib
