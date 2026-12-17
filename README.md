@@ -1,8 +1,6 @@
 # MIRAGE
 ### Provenance-Guided Threat Attribution and Experimental Cyber Defence
 
-**MIRAGE is one research prototype.** P1, P2, V4, P3 and PPO are experimental components within that project, not separate MIRAGE systems.
-
 MIRAGE explores how operating-system provenance records can support attack attribution, resource-mediated path investigation, counterfactual graph analysis and safer defensive decisions. A separate experimental track studies adaptive cyber-deception using Proximal Policy Optimization (PPO) in a synthetic simulator.
 
 The repository keeps the two research tracks clearly distinguished:
