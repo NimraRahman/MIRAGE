@@ -33,11 +33,11 @@ I have kept two earlier reference notebooks in [notebooks/archive/](notebooks/ar
 
 These experiments measure different tasks. I do not combine their metrics into one MIRAGE performance score.
 
-## Summary of my contributions
+## Contribution Summary of Prototype
 
 I developed MIRAGE as a multi-track research prototype to examine several stages of provenance-guided intrusion recognition and experimental cyber defence. Its real-data THEIA_E3 track and synthetic PPO track are separate experiments; they do not form a single deployed or end-to-end defence system.
 
-| Contribution | What I implemented and evaluated | Recorded evidence and qualification |
+| Contribution | Implementation and Evaluation | Evidence |
 |---|---|---|
 | **Cross-campaign provenance attribution** | I compared aggregate and graph-context engineered features using Random Forest models. | Graph context increased ROC-AUC from **0.9402 to 0.9606**, increased Recall@5% from **0.7029 to 0.7271**, and reduced the separate benign-process FPR from **0.002578 to 0.000825** (about a **68% relative reduction**). Average Precision decreased from 0.5047 to 0.3821, so graph context did not improve every metric. |
 | **Evaluation under incomplete telemetry** | I tested attribution performance while randomly removing increasing fractions of recorded events. | Aggregate AP declined from **0.5047 to 0.0402** at 70% event loss; graph-context AP declined from 0.3821 to 0.0364. This measures random event deletion, not correlated outages or adversarial telemetry suppression. |
