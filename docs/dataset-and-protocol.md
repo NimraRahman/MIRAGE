@@ -29,7 +29,7 @@ The event schema used by the extraction includes event IDs, operation names, tim
 | Browser Extension | 12 April 2018 | 259,680 |
 | Firefox Backdoor | 10 April 2018 | 223,029 |
 
-The labels were mapped from ORTHRUS ground-truth metadata. The run record states that 61 Browser Extension and 58 Firefox Backdoor labelled index IDs were mapped. The process-level positive counts in the attack graphs were reported separately in the pipeline; do not assume index-ID counts and process counts are interchangeable.
+The labels were mapped from ORTHRUS ground-truth metadata. The run record states that 61 Browser Extension UUIDs and 58 Firefox Backdoor UUIDs were mapped to index IDs, with zero UUIDs unmapped. UUID counts, index-ID counts, and process-level positive counts are different units and must not be conflated.
 
 ## Benign sampling
 
