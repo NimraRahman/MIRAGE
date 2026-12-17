@@ -1,0 +1,8 @@
+# Compatible version ranges for the PPO simulator notebooks.
+# This is not a historical lockfile and does not reproduce PPO v2 by itself.
+numpy>=1.24,<3
+pandas>=2.0,<4
+matplotlib>=3.7,<4
+gymnasium>=0.29,<2
+stable-baselines3>=2.5,<3
+torch>=2.2,<3
