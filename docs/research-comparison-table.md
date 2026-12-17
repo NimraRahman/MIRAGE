@@ -12,3 +12,16 @@ I present MIRAGE in comparison to related recent published papers.
 | **SDTED (2025)** | Causality-preserving graph-structure evaluation using Structure and Depth Preserving Tree Edit Distance. | DARPA Engagement attack scenarios. | Introduces a graph-structure similarity measure; no directly comparable detector AP/F1 score. | I include SDTED as a methodological comparator for provenance-graph reconstruction quality, not as a detector result. |
 
 
+## Where MIRAGE contributes something additional
+
+| Research capability | ORTHRUS | MotifTrace | PIDSMaker | SDTED | MIRAGE |
+|---|---|---|---|---|---|
+| Provenance-based threat attribution | Yes | Yes — multi-stage attack-path reconstruction | Yes — provenance IDS benchmarking | — | Yes |
+| Cross-campaign evaluation | Reported | Reported across campaigns | Multi-dataset | — | Yes |
+| Missing-telemetry degradation experiments | Not established in this comparison | Not established in this comparison | Not established in this comparison | — | Yes |
+| Resource-mediated path investigation | Dependency-based attribution | Multi-stage paths | Detection benchmark; not a path-investigation result | — | Yes |
+| Counterfactual graph node-removal analysis | Not established in this comparison | Not established in this comparison | Not established in this comparison | Related graph-structure evaluation, different objective | Yes |
+| Defensive intervention safety and abstention | Not established in this comparison | Not established in this comparison | Not established in this comparison | — | Yes |
+| PPO-based adaptive cyber-deception | Not established in this comparison | Not established in this comparison | Not established in this comparison | — | Yes |
+
+*Note: This table summarises the capabilities evidenced in the specific studies and results compared here. “Not established in this comparison” does not mean that a research project could never support that capability. The table compares research scope, not overall performance; the methods use different datasets, tasks and evaluation protocols.*
