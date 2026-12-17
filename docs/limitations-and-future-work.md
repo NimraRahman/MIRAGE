@@ -50,4 +50,4 @@
 
 ## How I position the current work
 
-I present MIRAGE as an exploratory research prototype. My current results do not establish a validated production defence, a complete path-reconstruction benchmark or proof of state-of-the-art superiority.
+I present MIRAGE as an exploratory research prototype.
