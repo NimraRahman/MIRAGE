@@ -1,0 +1,12 @@
+# Static reachability summary. Pair sets for candidates 284406 and 216933 were sampled; results do not represent live process containment.
+fold,candidate_index_id,pairs_evaluated,pairs_available,disconnected_pairs,static_disconnection_rate,sampling_note
+1,284406,300,646,298,0.993333,Sampled 300 of 646 pairs
+1,284529,1,1,0,0.0,All identified pairs evaluated
+1,284578,68,68,68,1.0,All identified pairs evaluated
+2,216374,2,2,1,0.5,All identified pairs evaluated
+2,216473,3,3,0,0.0,All identified pairs evaluated
+2,216760,8,8,4,0.5,All identified pairs evaluated
+2,216784,10,10,5,0.5,All identified pairs evaluated
+2,216834,12,12,6,0.5,All identified pairs evaluated
+2,216932,6,6,0,0.0,All identified pairs evaluated
+2,216933,300,25287,300,1.0,Sampled 300 of 25287 pairs
