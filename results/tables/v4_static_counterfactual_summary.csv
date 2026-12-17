@@ -1,0 +1,3 @@
+candidate_process_id,sampled_previously_reachable_pairs,disconnected_pairs_after_removal,structural_disruption_rate,interpretation
+284406,300,298,0.993333,"Static directed-graph reachability; sampled pairs; not real containment."
+216933,300,300,1.000000,"Static directed-graph reachability; sampled pairs; not real containment."
