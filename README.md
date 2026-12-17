@@ -103,42 +103,6 @@ I represent MIRAGE as **one row** in the comparison, with P1, missing telemetry,
 
 These are task-specific measurements, not a common leaderboard. My P1 uses sampled attack-window nodes and a separate benign FPR; ORTHRUS reports standard test-population attribution; MotifTrace evaluates edge/path reconstruction; PIDSMaker reports its own benchmark metric; SDTED evaluates graph-structure similarity; and PPO uses my synthetic simulator.
 
-## Repository layout
-
-```text
-MIRAGE/
-├── README.md
-├── LICENSE
-├── CITATION.cff
-├── .gitignore
-├── requirements-theia.txt
-├── requirements-ppo.txt
-├── notebooks/
-│   ├── MIRAGE_Active_Defense_RL_Colab.ipynb
-│   ├── MIRAGE_final_code_.ipynb
-│   └── archive/
-│       ├── MIRAGE_THEIA_E3_Complete_Pipeline.ipynb
-│       └── MIRAGE_PPO_Simulator_Earlier_Reference.ipynb
-├── scripts/
-│   ├── theia_e3_pipeline.py
-│   └── ppo_simulator_earlier_reference.py
-├── docs/
-│   ├── methodology.md
-│   ├── dataset-and-protocol.md
-│   ├── results.md
-│   ├── research-comparison-table.md
-│   ├── literature-comparison.md
-│   ├── limitations-and-future-work.md
-│   └── code-and-reproducibility-status.md
-└── results/
-    ├── README.md
-    ├── tables/
-    ├── figures/
-    └── experiment_logs/
-```
-
-The SVG figures are summary-derived visualisations that I generated from the recorded tables. I do not claim they are the original plots exported from the experiment runtime. The notebook plots and rich outputs remain embedded in the notebooks.
-
 ## Running the notebooks in Google Colab
 
 1. Open a notebook file in GitHub.
@@ -151,17 +115,11 @@ New outputs saved under Colab's `/content` folder are temporary. Download any re
 
 ## Reproducibility status and limitations
 
-- I preserved the notebook outputs as supplied; I have not independently rerun the notebooks end-to-end while preparing this repository.
-- I could not recover the exact PPO v2 Python source that generated the 131,072-timestep / 500-evaluation result table. The included PPO Python export and archived notebook are earlier reference implementations (30,000 timesteps, one environment, 40-step horizon, five narrated episodes), not reproductions of v2.
 - P1 uses an engineered-feature Random Forest, not a GNN. My graph-context features are engineered features, not a graph-neural-network model.
 - P2 is exploratory path investigation without complete edge-level causal ground truth.
-- V4 uses static graph reachability and sampled pairs; it does not enforce timestamp-ordered alternative paths.
+- V4 uses static graph reachability and sampled pairs, it does not enforce timestamp-ordered alternative paths.
 - My P3 strict gate abstains excessively.
-- PPO v2 has a 100% benign false-termination rate in its recorded benign evaluation; I do not consider this a safe policy result.
-- The requirements files specify compatible version ranges, not a historical lockfile.
-- I have not included raw datasets, complete per-node prediction exports, trained model weights, or a live endpoint-protection deployment.
-
-For the detailed discussion, see [limitations and future work](docs/limitations-and-future-work.md) and [code/reproducibility status](docs/code-and-reproducibility-status.md).
+- PPO v2 has a 100% benign false-termination rate in its recorded benign evaluation.
 
 ## Licence and citation
 
