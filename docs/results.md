@@ -88,6 +88,16 @@ At 30% missing events, capture was 0.361919 with no supervisor, 0.279418 with th
 
 The PPO evaluation is synthetic. The 100% benign false-termination result is a major safety limitation.
 
+## Summary-derived figures
+
+These SVG charts were created from the recorded summary values for easier inspection. They are not the original notebook-generated plot files:
+
+- [P1 mean metrics](../results/figures/p1_mean_metrics.svg)
+- [Missing-telemetry AP](../results/figures/missing_telemetry_ap.svg)
+- [P2 source-selection precision](../results/figures/p2_source_selection_precision.svg)
+- [P3 safety trade-off](../results/figures/p3_safety_tradeoff.svg)
+- [V4 static disconnection](../results/figures/v4_static_disconnection.svg)
+
 ## Interpretation
 
 Do not combine AP, source-label precision, graph disconnection, malicious-process capture, and PPO compromise into one composite score. They evaluate different tasks and use different units of analysis.
