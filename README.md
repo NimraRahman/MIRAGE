@@ -1,5 +1,6 @@
-# MIRAGE - Multi-Source Intrusion Recognition and Adaptive Graph-based Evaluation
-*A Provenance-Guided Prototype for Threat Attribution and Experimental Adaptive Cyber Defence*
+# MIRAGE: Multi-Source Intrusion Recognition and Adaptive Graph-based Evaluation
+
+**A Provenance-Guided Prototype for Threat Attribution and Experimental Adaptive Cyber Defence**
 
 I developed MIRAGE to explore how operating-system provenance records can support attack attribution, resource-mediated path investigation, counterfactual graph analysis and safer defensive decisions. I also built a separate experimental track to study adaptive cyber-deception using Proximal Policy Optimization (PPO) in a synthetic simulator.
 
