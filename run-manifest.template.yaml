@@ -1,0 +1,51 @@
+schema_version: "1.0"
+project: "MIRAGE"
+experiment_track: "TODO: THEIA provenance | synthetic PPO"
+code:
+  git_commit: "TODO"
+  entrypoint: "TODO"
+  notebook_or_script: "TODO"
+data:
+  source: "TODO: PIDSMaker THEIA_E3 or synthetic simulator configuration"
+  dataset_revision_or_generator_commit: "TODO"
+  retrieved_at_utc: "TODO"
+  file_manifest_sha256: "TODO"
+  campaign_or_scenario: []
+  label_source_and_semantics: "TODO"
+  train_validation_test_definition: "TODO"
+  sampled_population_hash: "TODO"
+randomness:
+  data_seed: "TODO"
+  model_seed: "TODO"
+  environment_seed: "TODO"
+  evaluation_seed: "TODO"
+  independent_repetitions: "TODO"
+model_and_policy:
+  model_type: "TODO"
+  features_available_at_decision_time: []
+  hyperparameters: {}
+  threshold_selection: "TODO: validation-only rule"
+robustness:
+  fault_family: "TODO"
+  severity: "TODO"
+  repetitions: "TODO"
+  attacker_capabilities: []
+  benign_workload_scenarios: []
+evaluation:
+  baselines: []
+  metrics: []
+  confidence_interval_method: "TODO"
+  resampling_unit: "TODO"
+  risk_coverage_or_false_action_analysis: "TODO"
+environment:
+  python: "TODO"
+  operating_system: "TODO"
+  hardware: "TODO"
+  packages_lockfile_or_freeze_sha256: "TODO"
+outputs:
+  run_directory: "TODO"
+  result_files: []
+  figure_files: []
+  output_manifest_sha256: "TODO"
+known_deviations_or_warnings:
+  - "TODO: explicitly record unrecovered source, incomplete ground truth, static graph assumptions or other limitations"
