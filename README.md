@@ -142,3 +142,13 @@ New outputs saved under Colab's `/content` folder are temporary. Download any re
 ## Licence and citation
 
 I retained the existing [LICENSE](LICENSE). Please check the dataset and third-party component terms separately before redistribution. Citation metadata are in [CITATION.cff](CITATION.cff).
+
+## Relationship to the Evidence-Assured AI Cyber Defence Research Programme
+
+MIRAGE contributes to my research on **provenance-guided threat attribution, investigation and response safety**. Its real-data track examines cross-campaign attribution, graph context, incomplete telemetry, resource-mediated investigation and intervention trade-offs. Its synthetic PPO cyber-deception simulator is a separate experimental track.
+
+Within the broader programme, MIRAGE addresses what a security system can infer from provenance evidence and how defensive decisions can produce both beneficial and harmful outcomes. The findings also motivate explicit treatment of uncertainty, abstention and additional evidence acquisition.
+
+**Current boundary:** the real-data provenance experiments and synthetic PPO simulator are separate. Static graph counterfactuals do not demonstrate real-world attack prevention, and the PPO simulator is not a deployed operating-system defence. MIRAGE results should not be combined with NEXUS metrics without harmonising data, labels, splits and evaluation definitions.
+
+Related work: [NEXUS](https://github.com/NimraRahman/NEXUS) investigates observation reliability and evidence acquisition. The proposed coordinated study is described in the [Evidence-Assured AI Cyber Defence research programme](https://github.com/NimraRahman/NimraRahman/tree/main/research-programme).
