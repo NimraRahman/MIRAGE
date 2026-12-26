@@ -152,3 +152,7 @@ Within the broader programme, MIRAGE addresses what a security system can infer 
 **Current boundary:** the real-data provenance experiments and synthetic PPO simulator are separate. Static graph counterfactuals do not demonstrate real-world attack prevention, and the PPO simulator is not a deployed operating-system defence. MIRAGE results should not be combined with NEXUS metrics without harmonising data, labels, splits and evaluation definitions.
 
 Related work: [NEXUS](https://github.com/NimraRahman/NEXUS) investigates observation reliability and evidence acquisition. The proposed coordinated study is described in the [Evidence-Assured AI Cyber Defence research programme](https://github.com/NimraRahman/NimraRahman/tree/main/research-programme).
+
+## Reproducibility audit
+
+See the [MIRAGE reproducibility audit](docs/reproducibility-audit.md) for the current record of dataset and code provenance, baseline comparability, limited repetitions, missing PPO v2 source, robustness gaps and required validation.
