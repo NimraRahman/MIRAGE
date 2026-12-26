@@ -156,3 +156,5 @@ Related work: [NEXUS](https://github.com/NimraRahman/NEXUS) investigates observa
 ## Reproducibility audit
 
 See the [MIRAGE reproducibility audit](docs/reproducibility-audit.md) for the current record of dataset and code provenance, baseline comparability, limited repetitions, missing PPO v2 source, robustness gaps and required validation.
+
+For every new experiment, retain a completed copy of the [run-manifest template](run-manifest.template.yaml) with the run outputs.
